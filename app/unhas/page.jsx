@@ -73,14 +73,14 @@ const serviceSchema = {
     {
       "@type": "Offer",
       "name": "Manutenção de alongamento em gel",
-      "price": 175,
+      "price": 150,
       "priceCurrency": "BRL",
       "url": "https://www.romanahairstudio.com.br/unhas"
     },
     {
       "@type": "Offer",
       "name": "Esmaltação em gel",
-      "price": 130,
+      "price": 100,
       "priceCurrency": "BRL",
       "url": "https://www.romanahairstudio.com.br/unhas"
     },
@@ -123,8 +123,9 @@ const precosMaosPes = [
 
 const precos = [
   ['Alongamento em gel (Molde F1)', 'R$ 200,00'],
-  ['Manutenção de alongamento em gel', 'R$ 175,00'],
-  ['Esmaltação em gel', 'R$ 130,00'],
+  ['Manutenção de alongamento em gel', 'R$ 150,00'],
+  ['Esmaltação em gel', 'R$ 100,00'],
+  ['Esmaltação em gel com manicure ou pedicure', 'R$ 130,00'],
   ['Banho de gel', 'R$ 150,00'],
   ['Blindagem', 'R$ 130,00'],
 ]

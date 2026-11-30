@@ -48,7 +48,7 @@ const perguntas = [
   },
   {
     q: 'Posso fazer maquiagem e penteado no mesmo dia?',
-    a: 'Sim. É só avisar na hora de agendar que a equipe organiza os horários. O penteado custa a partir de R$ 200.',
+    a: 'Sim. É só avisar na hora de agendar que a equipe organiza os horários. O penteado custa a partir de R$ 300.',
   },
   {
     q: 'Qual o horário de atendimento?',

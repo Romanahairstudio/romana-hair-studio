@@ -22,7 +22,7 @@ const services = [
   },
   {
     "name": "Ventosaterapia",
-    "price": 160,
+    "price": 150,
     "duration": "60 min",
     "description": "Técnica que utiliza ventosas sobre a pele. A aplicação e os cuidados são orientados pela profissional, conforme avaliação individual.",
     "slug": "ventosaterapia",
@@ -42,7 +42,7 @@ const services = [
   },
   {
     "name": "Massagem relaxante",
-    "price": 150,
+    "price": 130,
     "duration": "60 min",
     "description": "Movimentos manuais em uma sessão dedicada ao relaxamento e ao bem-estar.",
     "slug": "massagem-relaxante",

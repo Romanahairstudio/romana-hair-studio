@@ -2,7 +2,7 @@ import HeaderBooking from '../HeaderBooking'
 
 export const metadata = {
   title: 'Cabeleireiro e Trancista na Vila Romana, Lapa | Romana Hair Studio',
-  description: 'Corte feminino R$ 160, escova a partir de R$ 100, progressiva a partir de R$ 360, luzes e mechas a partir de R$ 599, balayage a partir de R$ 450, tranças a partir de R$ 150 e corte masculino R$ 85 na Vila Romana, Lapa. Agende pelo WhatsApp.',
+  description: 'Corte feminino R$ 160, escova a partir de R$ 100, progressiva a partir de R$ 310, luzes e mechas a partir de R$ 599, balayage a partir de R$ 450, tranças a partir de R$ 150 e corte masculino R$ 85 na Vila Romana, Lapa. Agende pelo WhatsApp.',
   alternates: { canonical: '/cabeleireiro' },
 }
 
@@ -21,7 +21,7 @@ const schema = {
   offers: [
     { '@type': 'Offer', name: 'Corte feminino', price: 160, priceCurrency: 'BRL' },
     { '@type': 'Offer', name: 'Escova', priceSpecification: { '@type': 'PriceSpecification', minPrice: 100, priceCurrency: 'BRL' } },
-    { '@type': 'Offer', name: 'Progressiva', priceSpecification: { '@type': 'PriceSpecification', minPrice: 360, priceCurrency: 'BRL' } },
+    { '@type': 'Offer', name: 'Progressiva', priceSpecification: { '@type': 'PriceSpecification', minPrice: 310, priceCurrency: 'BRL' } },
     { '@type': 'Offer', name: 'Luzes e mechas', priceSpecification: { '@type': 'PriceSpecification', minPrice: 599, priceCurrency: 'BRL' } },
     { '@type': 'Offer', name: 'Balayage', priceSpecification: { '@type': 'PriceSpecification', minPrice: 450, priceCurrency: 'BRL' } },
     { '@type': 'Offer', name: 'Corte masculino', price: 85, priceCurrency: 'BRL' },
@@ -34,7 +34,7 @@ const schema = {
 const precos = [
   ['Corte feminino', 'R$ 160,00'],
   ['Escova', 'a partir de R$ 100,00'],
-  ['Progressiva', 'a partir de R$ 360,00'],
+  ['Progressiva', 'a partir de R$ 310,00'],
   ['Luzes e mechas', 'a partir de R$ 599,00'],
   ['Balayage', 'a partir de R$ 450,00'],
   ['Corte masculino', 'R$ 85,00'],
