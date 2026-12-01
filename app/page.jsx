@@ -13,6 +13,7 @@ import styles from './home.module.css'
 
 export default function RomanaHairLandingPage() {
   const whatsapp = 'https://wa.me/5511961990862?text=Ol%C3%A1%2C%20vim%20pelo%20site%20do%20Romana%20e%20gostaria%20de%20mais%20informações%20sobre%20os%20serviços%20do%20Salão.'
+  const whatsappFestas = 'https://wa.me/5511961990862?text=' + encodeURIComponent('Olá! Vim pelo site do Romana e gostaria de agendar um horário para as festas de fim de ano.')
 
   const services = [
     { title: 'Cabelo', text: 'Cortes, coloração, mechas, tratamentos e muito mais para realçar sua beleza.', icon: '✂', img: '/images/home/card-cabelo-novo.webp', alt: 'Cabelo loiro com camadas e finalização', fit: 'contain', href: '/cabeleireiro', linkText: 'Conheça os serviços de cabelo' },
@@ -51,7 +52,7 @@ export default function RomanaHairLandingPage() {
 
       <div className="natal-faixa">
         <span aria-hidden="true">✦</span>
-        <p>Feliz Natal do Romana Hair Studio</p>
+        <p>Natal e Réveillon: garanta seu horário para as festas. <a href={whatsappFestas} target="_blank" rel="noreferrer">Agendar pelo WhatsApp ↗</a></p>
         <span aria-hidden="true">✦</span>
       </div>
 
