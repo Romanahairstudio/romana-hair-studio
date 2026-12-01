@@ -27,7 +27,7 @@ const schema = {
     { '@type': 'Offer', name: 'Corte masculino', price: 85, priceCurrency: 'BRL' },
     { '@type': 'Offer', name: 'Barba', priceSpecification: { '@type': 'PriceSpecification', minPrice: 45, priceCurrency: 'BRL' } },
     { '@type': 'Offer', name: 'Coloração', priceSpecification: { '@type': 'PriceSpecification', minPrice: 250, maxPrice: 460, priceCurrency: 'BRL' } },
-    { '@type': 'Offer', name: 'Hidratação', priceSpecification: { '@type': 'PriceSpecification', minPrice: 180, maxPrice: 190, priceCurrency: 'BRL' } },
+    { '@type': 'Offer', name: 'Hidratação', priceSpecification: { '@type': 'PriceSpecification', minPrice: 120, maxPrice: 190, priceCurrency: 'BRL' } },
     { '@type': 'Offer', name: 'Tranças', priceSpecification: { '@type': 'PriceSpecification', minPrice: 150, priceCurrency: 'BRL' } },
   ],
   url: 'https://www.romanahairstudio.com.br/cabeleireiro',
@@ -55,7 +55,7 @@ const precosHidratacao = [
   ['Hidratação Truss Metal', 'R$ 190,00'],
   ['Hidratação Sebastian', 'R$ 190,00'],
   ['Hidratação SP Luxe Oil', 'R$ 190,00'],
-  ['Hidratação Oil Reflections', 'R$ 190,00'],
+  ['Aplicação de hidratação (cliente traz o produto)', 'R$ 120,00'],
 ]
 const button = 'inline-flex rounded-2xl bg-[#465947] px-7 py-4 text-white font-bold hover:bg-[#352e2a] transition'
 
