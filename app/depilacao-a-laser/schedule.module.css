@@ -62,3 +62,52 @@
     flex-basis: 100%;
   }
 }
+
+.promo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  list-style: none;
+  padding: 0;
+}
+
+.promo li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid #dfbd88;
+  border-radius: 999px;
+}
+
+.promo strong {
+  color: #f2d5a7;
+  font: 1.5rem/1 Georgia, serif;
+}
+
+.gift {
+  margin-top: 0.875rem;
+}
+
+.terms {
+  margin-top: 0.625rem;
+  font-size: 0.8125rem;
+  opacity: 0.85;
+}
+
+.flyer {
+  flex: 0 1 14rem;
+  width: 100%;
+  max-width: 14rem;
+  height: auto;
+  border-radius: 0.75rem;
+}
+
+@media (max-width: 520px) {
+  .flyer {
+    flex-basis: 100%;
+    max-width: 18rem;
+    margin: 0 auto;
+  }
+}
