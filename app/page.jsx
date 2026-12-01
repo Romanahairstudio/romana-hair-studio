@@ -49,6 +49,12 @@ export default function RomanaHairLandingPage() {
         <HeaderBooking whatsapp={whatsapp} />
       </header>
 
+      <div className="natal-faixa">
+        <span aria-hidden="true">✦</span>
+        <p>Feliz Natal do Romana Hair Studio</p>
+        <span aria-hidden="true">✦</span>
+      </div>
+
       <section id="inicio" className={styles.hero}>
         <div id="conteudo" className={styles.heroText}>
           <h1 className={styles.eyebrow}>SALÃO DE BELEZA NA VILA ROMANA, LAPA</h1>

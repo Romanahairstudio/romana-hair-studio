@@ -1,4 +1,5 @@
 import './globals.css'
+import './natal.css'
 
 const siteUrl = 'https://www.romanahairstudio.com.br'
 
@@ -98,7 +99,7 @@ export default function RootLayout({ children }) {
           }, true);
         ` }} />
       </head>
-      <body>{children}</body>
+      <body className="natal">{children}</body>
     </html>
   )
 }
