@@ -1,0 +1,64 @@
+.banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+  margin-bottom: 2rem;
+  padding: clamp(1.125rem, 3vw, 2rem);
+  border: 1px solid #977440;
+  border-radius: 1rem;
+  background: radial-gradient(ellipse at top right, #4f6957, #233c33 72%);
+  color: #fff8ee;
+}
+
+.date {
+  display: grid;
+  place-items: center;
+  min-width: 5.75rem;
+  min-height: 4.5rem;
+  padding: 0.5rem;
+  border: 1px solid #dfbd88;
+  border-radius: 0.625rem;
+  color: #f2d5a7;
+  font: 2rem/1 Georgia, serif;
+}
+
+.copy {
+  flex: 1 1 16rem;
+}
+
+.copy h2 {
+  font: clamp(1.5rem, 3vw, 2rem)/1.15 Georgia, serif;
+}
+
+.copy p {
+  margin-top: 0.4rem;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem;
+  padding: 0.625rem 1rem;
+  border-radius: 0.375rem;
+  background: #f1d6ab;
+  color: #20382f;
+  font-weight: 700;
+  text-align: center;
+}
+
+.cta:hover {
+  background: #ffe9c9;
+}
+
+.banner .cta:focus-visible {
+  outline-color: #fff8ee;
+  outline-offset: 4px;
+}
+
+@media (max-width: 520px) {
+  .copy, .cta {
+    flex-basis: 100%;
+  }
+}
