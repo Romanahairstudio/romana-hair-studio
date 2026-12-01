@@ -1,4 +1,5 @@
 import HeaderBooking from '../HeaderBooking'
+import LaserSchedule from './LaserSchedule'
 
 import styles from '../home.module.css'
 
@@ -55,6 +56,7 @@ export default function LaserPage() {
     <a className={styles.skip} href="#conteudo">Ir para o conteúdo</a>
     <header className={styles.header}><a href="/" className={styles.logo}>Romana<span>Hair Studio</span></a><nav className={styles.nav} aria-label="Navegação de depilação a laser"><a href="#tecnologia">Laser Ácrus</a><a href="#valores">Valores</a><a href="#duvidas">Dúvidas</a><a href="/">Início</a></nav><HeaderBooking whatsapp={whatsapp} /></header>
     <section id="conteudo" className={styles.section}>
+      <LaserSchedule whatsappDatas={whatsappDatas} />
       <nav aria-label="Caminho da página" className="text-sm text-[#62594f] mb-10"><a href="/" className="underline">Início</a> / Depilação a laser</nav>
       <div className="grid lg:grid-cols-2 gap-12 items-center">
         <div>

@@ -1,0 +1,45 @@
+.natal {
+  --natal-verde: #203c32;
+  --natal-dourado: #d3ae72;
+}
+
+.natal main > header {
+  border-bottom-color: var(--natal-dourado);
+}
+
+.natal main > footer {
+  background-color: var(--natal-verde);
+  border-top: 2px solid var(--natal-dourado);
+  color: #fff6e6;
+}
+
+.natal main > footer p {
+  color: #fff6e6;
+}
+
+.natal main > footer a:focus-visible {
+  outline-color: #fff6e6;
+}
+
+.natal-faixa + section {
+  background: radial-gradient(ellipse at 90% 0%, #eee1c8 0%, transparent 58%);
+}
+
+.natal-faixa {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(0.75rem, 3vw, 2rem);
+  padding: 0.6rem 1rem;
+  background: linear-gradient(110deg, #172e26, var(--natal-verde), #172e26);
+  color: #fff6e6;
+  text-align: center;
+}
+
+.natal-faixa p {
+  font: 1.125rem/1.35 Georgia, serif;
+}
+
+.natal-faixa span {
+  color: var(--natal-dourado);
+}
