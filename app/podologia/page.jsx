@@ -51,17 +51,18 @@ const cuidados = [
 ]
 const tratamentos = [
   ['Podologia simples', 'Sem encravamento ou infecção.', 'R$ 160'],
-  ['Podologia — encravamento leve', 'Inclui 1 retorno.', 'R$ 200'],
-  ['Podologia — encravamento médio ou infecção', 'Inclui 2 retornos.', 'R$ 320'],
+  ['Podologia com encravamento ou infecção — 1 retorno', 'Inclui 1 retorno.', 'R$ 200'],
+  ['Podologia com encravamento ou infecção — 2 retornos', 'Inclui 2 retornos.', 'R$ 250'],
   ['Tratamento de micose — avulso', 'Valor do atendimento avulso.', 'R$ 250'],
   ['Tratamento de micose — sessões quinzenais', 'Tratamento com duração mínima de 6 meses.', 'R$ 1.500'],
-  ['Verruga plantar (olho de peixe)', 'Atendimento conforme avaliação da profissional.', 'R$ 100'],
-  ['Colocação de órtese', 'Valor conforme avaliação da profissional.', 'R$ 100 a R$ 150'],
+  ['Verruga plantar (olho de peixe)', 'Atendimento conforme avaliação da profissional.', 'R$ 120'],
+  ['Órtese — 1 dedo', 'Órtese avulsa, sem sessão de podologia.', 'R$ 150'],
+  ['Órtese — 2 dedos', 'Órtese avulsa, sem sessão de podologia.', 'R$ 200'],
 ]
 const perguntas = [
   ['Quanto custa a sessão?', 'A podologia simples, sem encravamento ou infecção, custa R$ 160. Os demais atendimentos têm valores próprios, apresentados na tabela de serviços. A profissional avalia a necessidade de cada caso.'],
   ['Quanto tempo dura o atendimento?', 'Reserve aproximadamente 1h30 para a podologia simples. Para os demais serviços, consulte a duração ao agendar.'],
-  ['O atendimento inclui unhas encravadas?', 'A podologia simples de R$ 160 não inclui encravamentos. O atendimento para encravamento leve custa R$ 200 e inclui 1 retorno; para encravamento médio ou infecção, R$ 320 com 2 retornos. A indicação depende da avaliação da Jose.'],
+  ['O atendimento inclui unhas encravadas?', 'A podologia simples de R$ 160 não inclui encravamentos. O atendimento para encravamento ou infecção custa R$ 200 com 1 retorno, ou R$ 250 com 2 retornos. A indicação depende da avaliação da Jose.'],
   ['Como faço para agendar?', 'Fale com a recepção pelo WhatsApp para consultar os dias e horários disponíveis para podologia. O atendimento é realizado no Romana Hair Studio, na Rua Roma, 236, Vila Romana, São Paulo.'],
 ]
 export default function PodologiaPage() {

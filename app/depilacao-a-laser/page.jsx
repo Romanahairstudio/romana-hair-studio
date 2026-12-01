@@ -3,7 +3,7 @@ import HeaderBooking from '../HeaderBooking'
 import styles from '../home.module.css'
 
 const title = 'Depilação a Laser na Vila Romana, Lapa | Romana'
-const description = 'Depilação a laser feminina e masculina na Vila Romana, região da Lapa. Veja preços por área, sessões avulsas e pacotes de cinco sessões no Romana Hair Studio.'
+const description = 'Depilação a laser feminina e masculina na Vila Romana, região da Lapa. Veja preços por área, sessões avulsas e pacotes de cinco sessões, além da tabela de depilação com cera, no Romana Hair Studio.'
 export const metadata = { title, description, alternates: { canonical: '/depilacao-a-laser' }, openGraph: { title, description, url: '/depilacao-a-laser', type: 'website' } }
 const url = 'https://www.romanahairstudio.com.br/depilacao-a-laser'
 const whatsapp = 'https://wa.me/5511961990862?text=' + encodeURIComponent('Olá! Vim pela página de depilação a laser do Romana e gostaria de consultar avaliação, áreas atendidas e valores do laser Ácrus.')
@@ -23,6 +23,31 @@ const schema = { '@context': 'https://schema.org', '@graph': [
   { '@type': 'Service', '@id': url + '#service', name: 'Depilação a laser Ácrus', description, url, serviceType: 'Depilação a laser', provider: { '@id': 'https://www.romanahairstudio.com.br/#business' }, areaServed: ['Vila Romana', 'Lapa', 'São Paulo'] },
   { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Início', item: 'https://www.romanahairstudio.com.br' }, { '@type': 'ListItem', position: 2, name: 'Depilação a laser', item: url }] },
 ] }
+const precosCera = [
+  ['Buço com cera', 'R$ 45,00'],
+  ['Buço com linha', 'R$ 45,00'],
+  ['Queixo', 'R$ 50,00'],
+  ['Facial completa (linha ou cera)', 'R$ 110,00'],
+  ['Nariz', 'R$ 45,00'],
+  ['Orelha', 'R$ 45,00'],
+  ['Nuca feminina', 'R$ 55,00'],
+  ['Axilas', 'R$ 60,00'],
+  ['Braço inteiro', 'R$ 100,00'],
+  ['Mãos', 'R$ 45,00'],
+  ['Abdômen', 'R$ 110,00'],
+  ['Costas feminino', 'R$ 100,00'],
+  ['Costas masculino', 'R$ 150,00'],
+  ['Peito masculino', 'R$ 110,00'],
+  ['Virilha simples', 'R$ 70,00'],
+  ['Virilha completa', 'R$ 130,00'],
+  ['Íntima (perianal)', 'R$ 65,00'],
+  ['Nádegas', 'R$ 65,00'],
+  ['Meia perna', 'R$ 75,00'],
+  ['Perna inteira', 'R$ 120,00'],
+  ['Peito do pé', 'R$ 55,00'],
+  ['Dedos dos pés', 'R$ 45,00'],
+]
+const whatsappCera = 'https://wa.me/5511961990862?text=' + encodeURIComponent('Olá! Vim pelo site do Romana e gostaria de agendar depilação com cera.')
 const card = 'rounded-2xl border border-[#352e2a]/15 bg-[#fffcf8] p-7'
 export default function LaserPage() {
   return <main className={styles.home}>
@@ -69,6 +94,11 @@ export default function LaserPage() {
       <p className="text-sm text-[#62594f] mt-6">Cada pacote inclui cinco sessões de uma única área, sem combinação de regiões. O valor por sessão é o total do pacote dividido por cinco, não o valor de uma parcela. Consulte a recepção sobre formas de pagamento, validade e condições dos pacotes, limites de cada área e disponibilidade de agenda. Para outras áreas, solicite orçamento.</p>
       <p className="text-sm text-[#62594f] mt-4">Eventuais erros de digitação nos preços poderão ser corrigidos, respeitados os direitos do consumidor. Em caso de divergência, entre em contato com a recepção para esclarecimento antes da contratação.</p>
       <div className={styles.actions}><a className={styles.button} href={whatsapp} target="_blank" rel="noreferrer">Consultar disponibilidade e agendar ↗</a></div>
+    </div></section>
+    <section id="depilacao-com-cera" className="scroll-mt-28"><div className={styles.section}>
+      <div className={styles.sectionHeading}><div><p className={styles.eyebrow}>DEPILAÇÃO COM CERA E LINHA</p><h2>Prefere a cera?<br /><em>Também fazemos.</em></h2></div><p>Depilação com cera e com linha, feminina e masculina, no Romana Hair Studio. Valores por área, por sessão.</p></div>
+      <div className="overflow-x-auto rounded-xl border border-[#352e2a]/15 bg-[#fffcf8]"><table className="w-full text-left text-sm"><caption className="sr-only">Preços de depilação com cera e linha</caption><thead className="bg-[#dce5da] text-[#465947]"><tr><th scope="col" className="p-4">Área</th><th scope="col" className="p-4">Valor</th></tr></thead><tbody>{precosCera.map(([area, preco]) => <tr key={area} className="border-t border-[#352e2a]/10"><th scope="row" className="p-4 font-semibold">{area}</th><td className="p-4 whitespace-nowrap">{preco}</td></tr>)}</tbody></table></div>
+      <div className={styles.actions}><a className={styles.button} href={whatsappCera} target="_blank" rel="noreferrer">Agendar depilação com cera ↗</a></div>
     </div></section>
     <section id="resultados" className={styles.section}>
       <div className={styles.sectionHeading}><div><p className={styles.eyebrow}>ANTES E DEPOIS</p><h2>Resultados dos<br /><em>nossos clientes.</em></h2></div><p>Confira os registros de antes e depois da depilação a laser no Romana. Cada pessoa responde de uma forma ao tratamento.</p></div>
