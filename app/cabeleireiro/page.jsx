@@ -2,7 +2,7 @@ import HeaderBooking from '../HeaderBooking'
 
 export const metadata = {
   title: 'Cabeleireiro e Trancista na Vila Romana, Lapa | Romana Hair Studio',
-  description: 'Corte feminino R$ 160, escova a partir de R$ 100, progressiva a partir de R$ 310, luzes e mechas a partir de R$ 599, balayage a partir de R$ 450, tranças a partir de R$ 150 e corte masculino R$ 85 na Vila Romana, Lapa. Agende pelo WhatsApp.',
+  description: 'Corte feminino R$ 160, escova a partir de R$ 100, progressiva a partir de R$ 310, luzes e mechas a partir de R$ 599, balayage a partir de R$ 450, coloração a partir de R$ 250, hidratação a partir de R$ 180, tranças a partir de R$ 150 e corte masculino R$ 85 na Vila Romana, Lapa. Agende pelo WhatsApp.',
   alternates: { canonical: '/cabeleireiro' },
 }
 
@@ -26,6 +26,8 @@ const schema = {
     { '@type': 'Offer', name: 'Balayage', priceSpecification: { '@type': 'PriceSpecification', minPrice: 450, priceCurrency: 'BRL' } },
     { '@type': 'Offer', name: 'Corte masculino', price: 85, priceCurrency: 'BRL' },
     { '@type': 'Offer', name: 'Barba', priceSpecification: { '@type': 'PriceSpecification', minPrice: 45, priceCurrency: 'BRL' } },
+    { '@type': 'Offer', name: 'Coloração', priceSpecification: { '@type': 'PriceSpecification', minPrice: 250, maxPrice: 460, priceCurrency: 'BRL' } },
+    { '@type': 'Offer', name: 'Hidratação', priceSpecification: { '@type': 'PriceSpecification', minPrice: 180, maxPrice: 190, priceCurrency: 'BRL' } },
     { '@type': 'Offer', name: 'Tranças', priceSpecification: { '@type': 'PriceSpecification', minPrice: 150, priceCurrency: 'BRL' } },
   ],
   url: 'https://www.romanahairstudio.com.br/cabeleireiro',
@@ -40,6 +42,20 @@ const precos = [
   ['Corte masculino', 'R$ 85,00'],
   ['Barba', 'a partir de R$ 45,00'],
   ['Tranças', 'a partir de R$ 150,00'],
+]
+const precosColoracao = [
+  ['Coloração P', 'R$ 250,00'],
+  ['Coloração M', 'R$ 360,00'],
+  ['Coloração G', 'R$ 410,00'],
+  ['Coloração GG', 'R$ 460,00'],
+]
+const precosHidratacao = [
+  ['Hidratação Wella', 'R$ 180,00'],
+  ['Hidratação Truss', 'R$ 190,00'],
+  ['Hidratação Truss Metal', 'R$ 190,00'],
+  ['Hidratação Sebastian', 'R$ 190,00'],
+  ['Hidratação SP Luxe Oil', 'R$ 190,00'],
+  ['Hidratação Oil Reflections', 'R$ 190,00'],
 ]
 const button = 'inline-flex rounded-2xl bg-[#465947] px-7 py-4 text-white font-bold hover:bg-[#352e2a] transition'
 
@@ -77,6 +93,15 @@ export default function CabeleireiroPage() {
           <h2 className="font-serif text-4xl mb-8">Serviços de cabelo</h2>
           <div className="rounded-3xl border border-[#352e2a]/15 overflow-hidden bg-[#fffdf9]">
             {precos.map(([nome, preco]) => <div key={nome} className="flex items-center justify-between gap-5 px-5 sm:px-8 py-5 border-b last:border-b-0 border-[#352e2a]/15"><span className="text-[#62594f]">{nome}</span><strong className="text-[#465947] whitespace-nowrap">{preco}</strong></div>)}
+          </div>
+          <h3 className="font-serif text-3xl mt-12 mb-3">Coloração por tamanho</h3>
+          <p className="text-[#62594f] mb-6">O tamanho (P, M, G ou GG) é definido pelo comprimento e pelo volume do cabelo.</p>
+          <div className="rounded-3xl border border-[#352e2a]/15 overflow-hidden bg-[#fffdf9]">
+            {precosColoracao.map(([nome, preco]) => <div key={nome} className="flex items-center justify-between gap-5 px-5 sm:px-8 py-5 border-b last:border-b-0 border-[#352e2a]/15"><span className="text-[#62594f]">{nome}</span><strong className="text-[#465947] whitespace-nowrap">{preco}</strong></div>)}
+          </div>
+          <h3 className="font-serif text-3xl mt-12 mb-6">Hidratações</h3>
+          <div className="rounded-3xl border border-[#352e2a]/15 overflow-hidden bg-[#fffdf9]">
+            {precosHidratacao.map(([nome, preco]) => <div key={nome} className="flex items-center justify-between gap-5 px-5 sm:px-8 py-5 border-b last:border-b-0 border-[#352e2a]/15"><span className="text-[#62594f]">{nome}</span><strong className="text-[#465947] whitespace-nowrap">{preco}</strong></div>)}
           </div>
           <p className="text-[#62594f] text-sm mt-4">Escova, progressiva, luzes, mechas, balayage, tranças e barba podem variar conforme o comprimento e o volume do cabelo. Mande uma foto pelo WhatsApp para receber o valor do seu caso.</p>
         </div>
