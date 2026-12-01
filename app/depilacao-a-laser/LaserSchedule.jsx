@@ -33,7 +33,7 @@ export default function LaserSchedule({ whatsappDatas }) {
 
   const bookingUrl = hasUpcomingDate
     ? 'https://wa.me/5511961990862?text=' + encodeURIComponent(
-      'Olá! Vim pelo site do Romana e gostaria de consultar os horários da depilação a laser de ' + dateLabel + '.'
+      'Olá! Vim pelo site do Romana e gostaria de agendar no Laser Day de ' + dateLabel + ' (buço R$ 49 / axila R$ 79).'
     )
     : whatsappDatas
 
@@ -45,9 +45,22 @@ export default function LaserSchedule({ whatsappDatas }) {
         </time>
       )}
       <div className={styles.copy}>
-        <h2 id="agenda-laser">Próxima agenda de depilação a laser</h2>
+        <h2 id="agenda-laser">{hasUpcomingDate ? 'Laser Day: depilação a laser em ' + dateLabel : 'Próxima agenda de depilação a laser'}</h2>
         <p>{hasUpcomingDate ? dateFormat.format(appointment) : 'Fale com a recepção para saber a próxima data.'}</p>
+        {hasUpcomingDate && (
+          <>
+            <ul className={styles.promo}>
+              <li><span>Buço</span><strong>R$ 49</strong></li>
+              <li><span>Axila</span><strong>R$ 79</strong></li>
+            </ul>
+            <p className={styles.gift}><strong>Cortesia:</strong> faça outra área pelo valor normal e ganhe axila ou buço.</p>
+            <p className={styles.terms}>Condições válidas somente para atendimentos em {dateLabel}, para o público feminino e masculino, enquanto houver horários disponíveis. Os valores promocionais são por sessão avulsa e não valem para pacotes. A cortesia é de uma área por cliente, axila ou buço, e a área cortesia deve ser menor que a área paga.</p>
+          </>
+        )}
       </div>
+      {hasUpcomingDate && (
+        <img className={styles.flyer} src="/images/laser-day-19-12.webp" alt={'Laser Day Romana Hair Studio em ' + dateLabel + ': buço R$ 49, axila R$ 79 e cortesia de axila ou buço ao fazer outra área pelo valor normal'} width="1024" height="1536" loading="lazy" />
+      )}
       <a className={styles.cta} href={bookingUrl} target="_blank" rel="noreferrer">
         {hasUpcomingDate ? 'Consultar horários no WhatsApp' : 'Consultar próximas datas no WhatsApp'}
       </a>

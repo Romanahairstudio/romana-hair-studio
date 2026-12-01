@@ -1,4 +1,5 @@
 import HeaderBooking from './HeaderBooking'
+import LaserDayFaixa from './LaserDayFaixa'
 import OnlineBooking from './OnlineBooking'
 
 export const metadata = {
@@ -55,6 +56,7 @@ export default function RomanaHairLandingPage() {
         <p>Natal e Réveillon: garanta seu horário para as festas. <a href={whatsappFestas} target="_blank" rel="noreferrer">Agendar pelo WhatsApp ↗</a></p>
         <span aria-hidden="true">✦</span>
       </div>
+      <LaserDayFaixa />
 
       <section id="inicio" className={styles.hero}>
         <div id="conteudo" className={styles.heroText}>
