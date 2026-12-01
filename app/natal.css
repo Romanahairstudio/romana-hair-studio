@@ -43,3 +43,28 @@
 .natal-faixa span {
   color: var(--natal-dourado);
 }
+
+.natal-faixa a {
+  margin-left: 0.4rem;
+  color: var(--natal-dourado);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+
+.natal-faixa a:focus-visible {
+  outline: 2px solid #fff6e6;
+  outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+  .natal-faixa p {
+    font-size: 1rem;
+  }
+
+  .natal-faixa a {
+    display: inline-block;
+    margin: 0.25rem 0 0;
+  }
+}
