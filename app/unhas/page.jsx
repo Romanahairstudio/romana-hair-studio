@@ -131,6 +131,9 @@ const precos = [
 ]
 
 const resultados = [
+  { src: '/images/unhas-resultado-18.webp', alt: 'Unhas amendoadas com francesinha branca sobre enfeite vermelho' },
+  { src: '/images/unhas-resultado-19.webp', alt: 'Francesinha branca em unhas amendoadas, vista das duas mãos' },
+  { src: '/images/unhas-resultado-20.webp', alt: 'Detalhe das unhas com francesinha branca e acabamento brilhante' },
   { src: '/images/unhas-resultado-03.webp', alt: 'Unhas nude longas em formato amendoado' },
   { src: '/images/unhas-resultado-07.webp', alt: 'Unhas com francesinha preta e detalhes de brilho' },
   { src: '/images/unhas-resultado-01.webp', alt: 'Unhas vermelhas longas com acabamento brilhante' },
