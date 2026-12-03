@@ -160,7 +160,7 @@ export default function MegaHairPage() {
             <a href="#resultados" className="text-sm font-bold text-[#465947] underline underline-offset-4 whitespace-nowrap">Ver mais</a>
           </div>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-            {results.slice(0, 4).map((result) => (
+            {results.filter((r) => r.src !== '/images/h2.webp').slice(0, 4).map((result) => (
               <img key={result.src} src={result.src} alt={result.alt} loading="lazy" className="w-full aspect-[3/4] object-cover object-top rounded-[20px] border border-[#352e2a]/15" />
             ))}
           </div>
