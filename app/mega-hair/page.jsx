@@ -133,11 +133,11 @@ export default function MegaHairPage() {
                 Fazer manutenção
               </a>
             </div>
-            <dl className="mt-9 grid grid-cols-3 max-w-xl rounded-2xl border border-[#465947]/25 bg-[#fffdf9] divide-x divide-[#465947]/15">
+            <dl className="mt-9 grid sm:grid-cols-3 max-w-xl rounded-2xl border border-[#465947]/25 bg-[#fffdf9] divide-y sm:divide-y-0 sm:divide-x divide-[#465947]/15">
               {pricing.map(([label, value]) => (
-                <div key={label} className="p-4">
-                  <dt className="text-[#62594f] text-xs uppercase tracking-[0.12em] font-bold mb-1">{label}</dt>
-                  <dd className="font-serif text-lg leading-tight text-[#352e2a]">{value}</dd>
+                <div key={label} className="px-4 py-3 sm:p-4 flex sm:block items-baseline justify-between gap-3">
+                  <dt className="text-[#62594f] text-xs uppercase tracking-[0.08em] font-bold sm:mb-1">{label}</dt>
+                  <dd className="font-serif text-lg leading-tight text-[#352e2a] text-right sm:text-left">{value}</dd>
                 </div>
               ))}
             </dl>
