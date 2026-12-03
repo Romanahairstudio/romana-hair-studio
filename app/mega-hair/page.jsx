@@ -1,9 +1,9 @@
 import HeaderBooking from '../HeaderBooking'
 
 export const metadata = {
-  title: 'Mega Hair na Vila Romana | Manutenção e Venda de Cabelo',
-  description: 'Cabelo brasileiro do Sul para Mega Hair. Venda, aplicação e manutenção na Vila Romana, Lapa. Consulte opções e agende sua avaliação.',
-  openGraph: { title: 'Mega Hair na Vila Romana | Manutenção e Venda de Cabelo', description: 'Cabelo brasileiro do Sul para Mega Hair. Venda, aplicação e manutenção na Vila Romana, Lapa. Consulte opções e agende sua avaliação.' },
+  title: 'Mega Hair na Vila Romana e Lapa | Aplicação com Cabelo do Sul',
+  description: 'Aplicação de Mega Hair com cabelo brasileiro do Sul e outros tipos de cabelo na Vila Romana, Lapa. Fita adesiva, microlink, nanocápsulas, ponto americano e queratina. A partir de R$ 2.500, em até 12x.',
+  openGraph: { title: 'Mega Hair na Vila Romana e Lapa | Aplicação com Cabelo do Sul', description: 'Aplicação de Mega Hair com cabelo brasileiro do Sul e outros tipos de cabelo na Vila Romana, Lapa. Fita adesiva, microlink, nanocápsulas, ponto americano e queratina. A partir de R$ 2.500, em até 12x.' },
   alternates: { canonical: '/mega-hair' },
 }
 
@@ -52,11 +52,17 @@ const results = [
 ]
 
 const techniques = [
-  ['Queratina', 'Aplicação distribuída em mechas e planejada conforme a densidade e o objetivo de cada cliente.'],
-  ['Fita adesiva', 'Opção avaliada para distribuir os fios em faixas e buscar um acabamento discreto e integrado.'],
-  ['Ponto americano', 'Técnica selecionada de acordo com a estrutura do cabelo, o volume desejado e a rotina da cliente.'],
-  ['Microlink', 'Alternativa escolhida após a análise dos fios e do resultado esperado para a transformação.'],
-  ['Nanocápsulas', 'Pontos pequenos que podem favorecer um acabamento delicado, conforme a indicação profissional.'],
+  ['Fita adesiva', 'Faixas finas e planas, rentes à raiz. Ficam discretas e são indicadas para quem quer volume com acabamento leve.'],
+  ['Microlink', 'Pequenos anéis prendem as mechas sem cola nem calor. Uma opção prática para alongar e dar volume.'],
+  ['Nanocápsulas', 'Pontos de fixação bem pequenos e discretos, que favorecem um acabamento delicado.'],
+  ['Ponto americano', 'Mechas fixadas em pequenos pontos. Técnica versátil; na avaliação vemos se ela atende também cabelos mais curtos.'],
+  ['Queratina', 'Mechas fixadas em pequenas cápsulas de queratina, distribuídas conforme a densidade e o objetivo de cada cliente.'],
+]
+
+const pricing = [
+  ['Mega Hair com cabelo', 'a partir de R$\u00a02.500'],
+  ['Manutenção', 'a partir de R$\u00a0350'],
+  ['Pagamento', 'em até 12x sem juros'],
 ]
 
 const care = [
@@ -84,9 +90,18 @@ export default function MegaHairPage() {
 
       <header className="sticky top-0 z-50 bg-[#faf7f2] backdrop-blur-xl border-b border-[#352e2a]/15">
         <div className="max-w-[1260px] mx-auto px-5 lg:px-10 min-h-20 py-4 flex flex-wrap gap-4 items-center justify-between">
-          <a href="/" className="leading-none" aria-label="Voltar para a página inicial">
-            <div className="font-serif italic text-3xl tracking-wide">Romana</div>
-            <div className="font-serif italic text-base text-[#62594f] ml-12 -mt-1">Hair Studio</div>
+          <a href="/" className="flex items-center gap-3" aria-label="Romana Hair Studio — voltar para a página inicial">
+            <img
+              src="/images/romana-hair-studio-logo-oficial.webp"
+              alt="Logo Romana Hair Studio"
+              width="64"
+              height="64"
+              className="h-16 w-16 rounded-2xl border border-[#465947]/35 shadow-sm"
+            />
+            <div className="leading-none">
+              <div className="font-serif italic text-3xl tracking-wide">Romana</div>
+              <div className="font-serif italic text-base text-[#62594f] ml-12 -mt-1">Hair Studio</div>
+            </div>
           </a>
           <nav className="hidden xl:flex items-center gap-5 text-xs uppercase tracking-[0.12em] font-semibold text-[#62594f]">
             <a className="hover:text-[#465947] transition" href="#tecnicas">Técnicas</a>
@@ -105,19 +120,27 @@ export default function MegaHairPage() {
             <p className="text-[#465947] uppercase tracking-[0.3em] text-sm font-bold mb-5">Romana Hair Studio · São Paulo</p>
             <h1 className="font-serif text-5xl sm:text-6xl lg:text-[78px] leading-[0.96] tracking-[-0.035em] mb-7">
               Mega Hair na Vila Romana
-              <span className="block italic text-[#465947]">Manutenção e venda de cabelo</span>
+              <span className="block italic text-[#465947]">Aplicação com cabelo brasileiro do Sul</span>
             </h1>
             <p className="max-w-xl text-[#62594f] text-lg lg:text-xl leading-relaxed mb-9">
-              Já usa Mega Hair e precisa fazer a manutenção? Está procurando cabelo para colocar ou renovar o seu alongamento? No Romana Hair Studio, na Vila Romana, você pode agendar uma avaliação para manutenção ou consultar as opções de cabelo para compra.
+              Alongamento e volume com resultado natural, feito por especialistas na Vila Romana, Lapa. Nosso destaque é o cabelo brasileiro do Sul, e também trabalhamos com outros tipos de cabelo. Técnicas: fita adesiva, microlink, nanocápsulas, ponto americano e queratina. A técnica é indicada na avaliação, conforme o seu cabelo e o resultado que você quer.
             </p>
             <div className="flex flex-wrap gap-4">
-              <a href={whatsappManutencao} target="_blank" rel="noreferrer" className="inline-flex justify-center rounded-2xl bg-[#465947] px-8 py-5 text-white font-extrabold uppercase tracking-wide shadow-sm hover:-translate-y-1 transition">
-                Agendar avaliação de manutenção
+              <a href={whatsapp} target="_blank" rel="noreferrer" className="inline-flex justify-center rounded-2xl bg-[#465947] px-8 py-5 text-white font-extrabold uppercase tracking-wide shadow-sm hover:-translate-y-1 transition">
+                Agendar avaliação de Mega Hair
               </a>
-              <a href={whatsappCompra} target="_blank" rel="noreferrer" className="inline-flex justify-center rounded-2xl border border-[#465947] px-8 py-5 font-extrabold uppercase tracking-wide hover:bg-[#465947] hover:text-white transition">
-                Consultar cabelos disponíveis
+              <a href={whatsappManutencao} target="_blank" rel="noreferrer" className="inline-flex justify-center rounded-2xl border border-[#465947] px-8 py-5 font-extrabold uppercase tracking-wide hover:bg-[#465947] hover:text-white transition">
+                Fazer manutenção
               </a>
             </div>
+            <dl className="mt-9 grid sm:grid-cols-3 max-w-xl rounded-2xl border border-[#465947]/25 bg-[#fffdf9] divide-y sm:divide-y-0 sm:divide-x divide-[#465947]/15">
+              {pricing.map(([label, value]) => (
+                <div key={label} className="px-4 py-3 sm:p-4 flex sm:block items-baseline justify-between gap-3">
+                  <dt className="text-[#62594f] text-xs uppercase tracking-[0.08em] font-bold sm:mb-1">{label}</dt>
+                  <dd className="font-serif text-lg leading-tight text-[#352e2a] text-right sm:text-left">{value}</dd>
+                </div>
+              ))}
+            </dl>
           </div>
           <div className="relative min-h-[520px] lg:min-h-[650px] rounded-[34px] overflow-hidden border border-[#352e2a]/15 shadow-sm">
             <img src="/images/h2.webp" alt="Resultado de Mega Hair no Romana Hair Studio" className="absolute inset-0 w-full h-full object-cover object-top" />
@@ -131,14 +154,34 @@ export default function MegaHairPage() {
       </section>
 
       <section className="relative z-10 px-5 lg:px-10 pb-16">
-        <div className="max-w-[1260px] mx-auto grid md:grid-cols-2 gap-5">
+        <div className="max-w-[1260px] mx-auto">
+          <div className="flex items-end justify-between gap-4 mb-6">
+            <h2 className="font-serif text-3xl lg:text-4xl">Resultados reais no Romana</h2>
+            <a href="#resultados" className="text-sm font-bold text-[#465947] underline underline-offset-4 whitespace-nowrap">Ver mais</a>
+          </div>
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+            {results.filter((r) => r.src !== '/images/h2.webp').slice(0, 4).map((result) => (
+              <img key={result.src} src={result.src} alt={result.alt} loading="lazy" className="w-full aspect-[3/4] object-cover object-top rounded-[20px] border border-[#352e2a]/15" />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="relative z-10 px-5 lg:px-10 pb-16">
+        <div className="max-w-[1260px] mx-auto grid md:grid-cols-3 gap-5">
+          <article className="rounded-[26px] border border-[#465947]/25 bg-[#dce5da] p-8">
+            <h2 className="font-serif text-3xl mb-4">Aplicação de Mega Hair</h2>
+            <p className="text-[#62594f] leading-relaxed">Colocamos Mega Hair com cabelo brasileiro do Sul, de alta qualidade, e também com outros tipos de cabelo. Na avaliação, alinhamos comprimento, volume e cor, indicamos a técnica mais adequada ao seu cabelo e passamos o orçamento.</p>
+            <p className="text-[#62594f] leading-relaxed mt-4">Aplicação com cabelo a partir de R$ 2.500, em até 12x sem juros.</p>
+            <a href={whatsapp} target="_blank" rel="noreferrer" className="inline-flex mt-6 rounded-2xl bg-[#465947] px-6 py-4 text-white font-bold">Quero colocar Mega Hair</a>
+          </article>
           <article className="rounded-[26px] border border-[#465947]/25 bg-[#dce5da] p-8">
             <h2 className="font-serif text-3xl mb-4">Manutenção de Mega Hair</h2>
-            <p className="text-[#62594f] leading-relaxed">Fazemos manutenção de Mega Hair e atendemos também quem colocou o alongamento em outro salão. Na avaliação, verificamos a técnica, o estado do cabelo e a fixação para orientar o que precisa ser feito e passar o orçamento.</p>
+            <p className="text-[#62594f] leading-relaxed">Fazemos manutenção de Mega Hair e atendemos também quem colocou o alongamento em outro salão. Na avaliação, verificamos a técnica, o estado do cabelo e a fixação para orientar o que precisa ser feito e passar o orçamento. Manutenção a partir de R$ 350.</p>
             <p className="text-[#62594f] leading-relaxed mt-4">Se você souber qual técnica usa, conte para a gente no WhatsApp. Se preferir, pode mandar fotos do seu Mega Hair para facilitar a conversa inicial.</p>
             <a href={whatsappManutencao} target="_blank" rel="noreferrer" className="inline-flex mt-6 rounded-2xl bg-[#465947] px-6 py-4 text-white font-bold">Quero avaliar meu Mega Hair</a>
           </article>
-          <article className="rounded-[26px] border border-[#465947]/25 bg-[#dce5da] p-8">
+          <article className="rounded-[26px] border border-[#465947]/25 bg-[#fffdf9] p-8">
             <h2 className="font-serif text-3xl mb-4">Venda de cabelo para Mega Hair</h2>
             <p className="text-[#62594f] leading-relaxed">Se você quer comprar cabelo para colocar um Mega Hair, aumentar o volume ou renovar seu alongamento, fale com a nossa equipe. Nosso foco é o cabelo brasileiro do Sul, de alta qualidade, e também trabalhamos com outros tipos de cabelo. Conte qual cor, comprimento e textura você procura para consultarmos as opções disponíveis e os valores.</p>
             <p className="text-[#62594f] leading-relaxed mt-4">Se ainda estiver em dúvida, mande uma foto do seu cabelo e uma referência do resultado que gostaria de alcançar.</p>
@@ -171,7 +214,7 @@ export default function MegaHairPage() {
               <h2 className="font-serif text-4xl lg:text-6xl leading-tight">Uma indicação para cada cabelo e objetivo</h2>
             </div>
             <p className="text-[#62594f] text-lg leading-relaxed max-w-2xl lg:ml-auto">
-              Trabalhamos com diferentes técnicas de Mega Hair. A escolha é feita após a avaliação presencial, considerando a base natural, a densidade dos fios, a rotina e o acabamento desejado.
+              Nosso foco é o cabelo brasileiro do Sul, de alta qualidade, e também trabalhamos com outros tipos de cabelo. A escolha da técnica é feita na avaliação presencial, considerando a base natural, a densidade dos fios, a rotina e o acabamento desejado.
             </p>
           </div>
 
@@ -189,7 +232,7 @@ export default function MegaHairPage() {
             <article className="rounded-[26px] border border-[#465947]/25 bg-[#dce5da] p-8">
               <p className="text-[#465947] uppercase tracking-[0.22em] text-xs font-bold mb-3">Orçamento e pagamento</p>
               <h3 className="font-serif text-3xl mb-4">Quanto custa o Mega Hair?</h3>
-              <p className="text-[#62594f] leading-relaxed">O valor depende do cabelo escolhido, da quantidade de fios e do serviço: compra, aplicação ou manutenção. Fale com a equipe para uma estimativa. Após a avaliação presencial, confirmamos o orçamento. Pagamento em até 12x sem juros.</p>
+              <p className="text-[#62594f] leading-relaxed">A aplicação com cabelo começa em R$ 2.500 e a manutenção em R$ 350. O valor final depende do cabelo escolhido, da quantidade de fios e da técnica, e é confirmado na avaliação presencial. Pagamento em até 12x sem juros.</p>
             </article>
           </div>
         </div>
