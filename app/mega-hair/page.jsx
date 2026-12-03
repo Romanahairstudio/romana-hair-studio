@@ -84,9 +84,18 @@ export default function MegaHairPage() {
 
       <header className="sticky top-0 z-50 bg-[#faf7f2] backdrop-blur-xl border-b border-[#352e2a]/15">
         <div className="max-w-[1260px] mx-auto px-5 lg:px-10 min-h-20 py-4 flex flex-wrap gap-4 items-center justify-between">
-          <a href="/" className="leading-none" aria-label="Voltar para a página inicial">
-            <div className="font-serif italic text-3xl tracking-wide">Romana</div>
-            <div className="font-serif italic text-base text-[#62594f] ml-12 -mt-1">Hair Studio</div>
+          <a href="/" className="flex items-center gap-3" aria-label="Romana Hair Studio — voltar para a página inicial">
+            <img
+              src="/images/romana-hair-studio-logo.svg"
+              alt="Logo Romana Hair Studio"
+              width="64"
+              height="64"
+              className="h-16 w-16 rounded-2xl border border-[#465947]/35 shadow-sm"
+            />
+            <div className="leading-none">
+              <div className="font-serif italic text-3xl tracking-wide">Romana</div>
+              <div className="font-serif italic text-base text-[#62594f] ml-12 -mt-1">Hair Studio</div>
+            </div>
           </a>
           <nav className="hidden xl:flex items-center gap-5 text-xs uppercase tracking-[0.12em] font-semibold text-[#62594f]">
             <a className="hover:text-[#465947] transition" href="#tecnicas">Técnicas</a>
