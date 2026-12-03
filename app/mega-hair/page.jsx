@@ -2,8 +2,8 @@ import HeaderBooking from '../HeaderBooking'
 
 export const metadata = {
   title: 'Mega Hair na Vila Romana e Lapa | Aplicação com Cabelo do Sul',
-  description: 'Aplicação de Mega Hair com cabelo brasileiro do Sul na Vila Romana, Lapa. Fita adesiva, microlink, nanocápsulas, ponto americano e queratina. A partir de R$ 2.500, em até 12x.',
-  openGraph: { title: 'Mega Hair na Vila Romana e Lapa | Aplicação com Cabelo do Sul', description: 'Aplicação de Mega Hair com cabelo brasileiro do Sul na Vila Romana, Lapa. Fita adesiva, microlink, nanocápsulas, ponto americano e queratina. A partir de R$ 2.500, em até 12x.' },
+  description: 'Aplicação de Mega Hair com cabelo brasileiro do Sul e outros tipos de cabelo na Vila Romana, Lapa. Fita adesiva, microlink, nanocápsulas, ponto americano e queratina. A partir de R$ 2.500, em até 12x.',
+  openGraph: { title: 'Mega Hair na Vila Romana e Lapa | Aplicação com Cabelo do Sul', description: 'Aplicação de Mega Hair com cabelo brasileiro do Sul e outros tipos de cabelo na Vila Romana, Lapa. Fita adesiva, microlink, nanocápsulas, ponto americano e queratina. A partir de R$ 2.500, em até 12x.' },
   alternates: { canonical: '/mega-hair' },
 }
 
@@ -92,7 +92,7 @@ export default function MegaHairPage() {
         <div className="max-w-[1260px] mx-auto px-5 lg:px-10 min-h-20 py-4 flex flex-wrap gap-4 items-center justify-between">
           <a href="/" className="flex items-center gap-3" aria-label="Romana Hair Studio — voltar para a página inicial">
             <img
-              src="/images/romana-hair-studio-logo.svg"
+              src="/images/romana-hair-studio-logo-oficial.webp"
               alt="Logo Romana Hair Studio"
               width="64"
               height="64"
@@ -123,7 +123,7 @@ export default function MegaHairPage() {
               <span className="block italic text-[#465947]">Aplicação com cabelo brasileiro do Sul</span>
             </h1>
             <p className="max-w-xl text-[#62594f] text-lg lg:text-xl leading-relaxed mb-9">
-              Alongamento e volume com resultado natural, feito por especialistas na Vila Romana, Lapa. Trabalhamos com fita adesiva, microlink, nanocápsulas, ponto americano e queratina. A técnica é indicada na avaliação, conforme o seu cabelo e o resultado que você quer.
+              Alongamento e volume com resultado natural, feito por especialistas na Vila Romana, Lapa. Nosso destaque é o cabelo brasileiro do Sul, e também trabalhamos com outros tipos de cabelo. Técnicas: fita adesiva, microlink, nanocápsulas, ponto americano e queratina. A técnica é indicada na avaliação, conforme o seu cabelo e o resultado que você quer.
             </p>
             <div className="flex flex-wrap gap-4">
               <a href={whatsapp} target="_blank" rel="noreferrer" className="inline-flex justify-center rounded-2xl bg-[#465947] px-8 py-5 text-white font-extrabold uppercase tracking-wide shadow-sm hover:-translate-y-1 transition">
@@ -171,7 +171,7 @@ export default function MegaHairPage() {
         <div className="max-w-[1260px] mx-auto grid md:grid-cols-3 gap-5">
           <article className="rounded-[26px] border border-[#465947]/25 bg-[#dce5da] p-8">
             <h2 className="font-serif text-3xl mb-4">Aplicação de Mega Hair</h2>
-            <p className="text-[#62594f] leading-relaxed">Colocamos Mega Hair com cabelo brasileiro do Sul, de alta qualidade. Na avaliação, alinhamos comprimento, volume e cor, indicamos a técnica mais adequada ao seu cabelo e passamos o orçamento.</p>
+            <p className="text-[#62594f] leading-relaxed">Colocamos Mega Hair com cabelo brasileiro do Sul, de alta qualidade, e também com outros tipos de cabelo. Na avaliação, alinhamos comprimento, volume e cor, indicamos a técnica mais adequada ao seu cabelo e passamos o orçamento.</p>
             <p className="text-[#62594f] leading-relaxed mt-4">Aplicação com cabelo a partir de R$ 2.500, em até 12x sem juros.</p>
             <a href={whatsapp} target="_blank" rel="noreferrer" className="inline-flex mt-6 rounded-2xl bg-[#465947] px-6 py-4 text-white font-bold">Quero colocar Mega Hair</a>
           </article>
@@ -214,7 +214,7 @@ export default function MegaHairPage() {
               <h2 className="font-serif text-4xl lg:text-6xl leading-tight">Uma indicação para cada cabelo e objetivo</h2>
             </div>
             <p className="text-[#62594f] text-lg leading-relaxed max-w-2xl lg:ml-auto">
-              Nosso foco é o cabelo brasileiro do Sul, de alta qualidade. A escolha da técnica é feita na avaliação presencial, considerando a base natural, a densidade dos fios, a rotina e o acabamento desejado.
+              Nosso foco é o cabelo brasileiro do Sul, de alta qualidade, e também trabalhamos com outros tipos de cabelo. A escolha da técnica é feita na avaliação presencial, considerando a base natural, a densidade dos fios, a rotina e o acabamento desejado.
             </p>
           </div>
 
