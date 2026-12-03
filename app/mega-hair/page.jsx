@@ -60,8 +60,8 @@ const techniques = [
 ]
 
 const pricing = [
-  ['Mega Hair com cabelo', 'a partir de R$ 2.500'],
-  ['Manutenção', 'a partir de R$ 350'],
+  ['Mega Hair com cabelo', 'a partir de R$\u00a02.500'],
+  ['Manutenção', 'a partir de R$\u00a0350'],
   ['Pagamento', 'em até 12x sem juros'],
 ]
 
