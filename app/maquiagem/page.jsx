@@ -1,6 +1,6 @@
 import HeaderBooking from '../HeaderBooking'
 
-const title = 'Maquiagem Profissional na Vila Romana | Romana Hair Studio'
+const title = 'Maquiagem Profissional na Lapa | Romana Hair Studio'
 const description = 'Maquiagem profissional na Vila Romana, São Paulo, para festas, casamentos e formaturas: express por R$ 250 e completa por R$ 300. Veja trabalhos reais e agende.'
 
 export const metadata = {

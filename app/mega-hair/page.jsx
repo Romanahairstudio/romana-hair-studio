@@ -1,9 +1,9 @@
 import HeaderBooking from '../HeaderBooking'
 
 export const metadata = {
-  title: 'Mega Hair na Vila Romana e Lapa | Aplicação com Cabelo do Sul',
-  description: 'Aplicação de Mega Hair com cabelo brasileiro do Sul e outros tipos de cabelo na Vila Romana, Lapa. Fita adesiva, microlink, nanocápsulas, ponto americano e queratina. A partir de R$ 2.500, em até 12x.',
-  openGraph: { title: 'Mega Hair na Vila Romana e Lapa | Aplicação com Cabelo do Sul', description: 'Aplicação de Mega Hair com cabelo brasileiro do Sul e outros tipos de cabelo na Vila Romana, Lapa. Fita adesiva, microlink, nanocápsulas, ponto americano e queratina. A partir de R$ 2.500, em até 12x.' },
+  title: 'Mega Hair na Lapa | Aplicação com Cabelo Brasileiro do Sul',
+  description: 'Mega Hair na Lapa (Vila Romana) com cabelo brasileiro do Sul e outros tipos de cabelo. Fita adesiva, microlink, nanocápsulas, ponto americano e queratina. A partir de R$ 2.500, em até 12x.',
+  openGraph: { title: 'Mega Hair na Lapa | Aplicação com Cabelo Brasileiro do Sul', description: 'Mega Hair na Lapa (Vila Romana) com cabelo brasileiro do Sul e outros tipos de cabelo. Fita adesiva, microlink, nanocápsulas, ponto americano e queratina. A partir de R$ 2.500, em até 12x.' },
   alternates: { canonical: '/mega-hair' },
 }
 

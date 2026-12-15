@@ -1,7 +1,7 @@
 import HeaderBooking from '../HeaderBooking'
 
 export const metadata = {
-  title: 'Estética Corporal na Vila Romana | Romana Hair Studio',
+  title: 'Estética Corporal na Lapa | Romana Hair Studio',
   description: 'Conheça os serviços de estética corporal do Romana Hair Studio na Vila Romana: drenagem linfática, massagens, criolipólise de placa, corrente russa, gessoterapia e outros.',
   alternates: { canonical: '/estetica-corporal' },
 }
