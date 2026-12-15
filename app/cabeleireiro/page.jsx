@@ -1,7 +1,7 @@
 import HeaderBooking from '../HeaderBooking'
 
 export const metadata = {
-  title: 'Cabeleireiro e Trancista na Vila Romana, Lapa | Romana Hair Studio',
+  title: 'Cabeleireiro e Trancista na Lapa | Romana Hair Studio',
   description: 'Corte feminino R$ 160, escova a partir de R$ 100, progressiva a partir de R$ 310, luzes e mechas a partir de R$ 599, balayage a partir de R$ 450, coloração a partir de R$ 250, hidratação a partir de R$ 180, tranças a partir de R$ 150 e corte masculino R$ 85 na Vila Romana, Lapa. Agende pelo WhatsApp.',
   alternates: { canonical: '/cabeleireiro' },
 }

@@ -1,7 +1,7 @@
 import HeaderBooking from '../HeaderBooking'
 
 export const metadata = {
-  title: 'Penteados na Vila Romana | Romana Hair Studio',
+  title: 'Penteados na Lapa e Vila Romana | Romana Hair Studio',
   description: 'Penteados para festas e ocasiões especiais na Vila Romana, São Paulo. Conheça os trabalhos do Romana no Romana Hair Studio e agende.',
   alternates: { canonical: '/penteados' },
 }

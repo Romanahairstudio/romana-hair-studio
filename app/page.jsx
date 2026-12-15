@@ -3,9 +3,9 @@ import LaserDayFaixa from './LaserDayFaixa'
 import OnlineBooking from './OnlineBooking'
 
 export const metadata = {
-  title: 'Salão de Beleza na Vila Romana, Lapa | Romana Hair Studio',
-  description: 'Cabeleireiro, manicure, Mega Hair e estética na Vila Romana, Lapa. Conheça os serviços do Romana na Rua Roma, 236. Agende pelo WhatsApp.',
-  openGraph: { title: 'Salão de Beleza na Vila Romana, Lapa | Romana Hair Studio', description: 'Cabeleireiro, manicure, Mega Hair e estética na Vila Romana, Lapa. Conheça os serviços do Romana na Rua Roma, 236. Agende pelo WhatsApp.' },
+  title: 'Salão de Beleza na Lapa e Vila Romana | Romana Hair Studio',
+  description: 'Salão de beleza na Lapa (Vila Romana): cabeleireiro, manicure, Mega Hair e estética na Rua Roma, 236, com estacionamento grátis. Agende pelo WhatsApp.',
+  openGraph: { title: 'Salão de Beleza na Lapa e Vila Romana | Romana Hair Studio', description: 'Salão de beleza na Lapa (Vila Romana): cabeleireiro, manicure, Mega Hair e estética na Rua Roma, 236, com estacionamento grátis. Agende pelo WhatsApp.' },
   alternates: { canonical: '/' },
 }
 

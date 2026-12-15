@@ -3,8 +3,8 @@ import HeaderBooking from '../HeaderBooking'
 import OnlineBooking from '../OnlineBooking'
 
 export const metadata = {
-  title: 'Estética Facial na Vila Romana | Romana Hair Studio',
-  description: 'Conheça os procedimentos de estética facial do Romana Hair Studio na Vila Romana: limpeza de pele, peeling de diamante, microagulhamento, hidratação, revitalização e dermaplaning, com valores.',
+  title: 'Limpeza de Pele e Estética Facial na Lapa | Romana',
+  description: 'Limpeza de pele, peeling de diamante, microagulhamento, hidratação facial e dermaplaning na Lapa (Vila Romana). Veja os valores de cada procedimento e agende pelo WhatsApp.',
   alternates: { canonical: '/estetica-facial' },
 }
 const services = [

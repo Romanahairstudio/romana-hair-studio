@@ -1,8 +1,8 @@
 import HeaderBooking from '../HeaderBooking'
 
 export const metadata = {
-  title: 'Cortes Femininos e Masculinos na Vila Romana | Romana',
-  description: 'Veja fotos reais de cortes femininos, masculinos, coloração e penteados da equipe do Romana Hair Studio na Vila Romana, São Paulo. Agende pelo WhatsApp.',
+  title: 'Fotos de Cortes Femininos e Masculinos na Lapa | Romana',
+  description: 'Veja fotos reais de cortes femininos e masculinos, coloração e penteados feitos no Romana Hair Studio, na Lapa (Vila Romana). Agende pelo WhatsApp.',
   alternates: { canonical: '/resultados-cortes' },
 }
 

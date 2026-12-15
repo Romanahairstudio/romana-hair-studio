@@ -3,9 +3,9 @@ import HeaderBooking from '../HeaderBooking'
 import OnlineBooking from '../OnlineBooking'
 
 export const metadata = {
-  title: 'Manicure, Pedicure e Unhas de Gel na Vila Romana | Romana',
-  description: 'Manicure R$ 45, pedicure R$ 50, spa dos pés e unhas de gel na Vila Romana, Lapa. Alongamento por R$ 200. Veja valores e resultados e agende no Romana.',
-  openGraph: { title: 'Manicure, Pedicure e Unhas de Gel na Vila Romana | Romana', description: 'Manicure R$ 45, pedicure R$ 50, spa dos pés e unhas de gel na Vila Romana, Lapa. Alongamento por R$ 200. Veja valores e resultados e agende no Romana.' },
+  title: 'Manicure e Unhas de Gel na Lapa e Vila Romana | Romana',
+  description: 'Manicure R$ 45, pedicure R$ 50, spa dos pés e unhas de gel na Lapa (Vila Romana). Alongamento por R$ 200. Veja valores e resultados e agende no Romana.',
+  openGraph: { title: 'Manicure e Unhas de Gel na Lapa e Vila Romana | Romana', description: 'Manicure R$ 45, pedicure R$ 50, spa dos pés e unhas de gel na Lapa (Vila Romana). Alongamento por R$ 200. Veja valores e resultados e agende no Romana.' },
   alternates: { canonical: 'https://www.romanahairstudio.com.br/unhas' },
 }
 

@@ -3,7 +3,7 @@ import LaserSchedule from './LaserSchedule'
 
 import styles from '../home.module.css'
 
-const title = 'Depilação a Laser na Vila Romana, Lapa | Romana'
+const title = 'Depilação a Laser na Lapa | Romana Hair Studio'
 const description = 'Depilação a laser feminina e masculina na Vila Romana, região da Lapa. Veja preços por área, sessões avulsas e pacotes de cinco sessões, além da tabela de depilação com cera, no Romana Hair Studio.'
 export const metadata = { title, description, alternates: { canonical: '/depilacao-a-laser' }, openGraph: { title, description, url: '/depilacao-a-laser', type: 'website' } }
 const url = 'https://www.romanahairstudio.com.br/depilacao-a-laser'

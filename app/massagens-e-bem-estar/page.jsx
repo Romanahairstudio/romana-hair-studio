@@ -1,7 +1,7 @@
 import HeaderBooking from '../HeaderBooking'
 import OnlineBooking from '../OnlineBooking'
 
-const title = 'Massagens e Bem-estar na Vila Romana | Romana Hair Studio'
+const title = 'Massagens e Bem-estar na Lapa | Romana Hair Studio'
 const description = 'Reflexologia, ventosaterapia, shiatsu, massagem relaxante, drenagem linfática, massagem modeladora e auriculoterapia na Vila Romana. Veja valores e agende.'
 export const metadata = {
   title,
