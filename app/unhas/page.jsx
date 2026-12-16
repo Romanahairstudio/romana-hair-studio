@@ -128,6 +128,7 @@ const precos = [
   ['Esmaltação em gel com manicure ou pedicure', 'R$ 130,00'],
   ['Banho de gel', 'R$ 150,00'],
   ['Blindagem', 'R$ 130,00'],
+  ['Remoção de gel feito em outro salão', 'R$ 50,00'],
 ]
 
 const resultados = [
@@ -158,6 +159,7 @@ const perguntas = [
   ['Qual é a diferença entre banho de gel e blindagem?', 'Ambos são feitos sobre as unhas naturais, mas diferem na técnica e na estrutura da aplicação. Nossa equipe pode orientar sobre a melhor opção para cada caso.'],
   ['Unhas de gel precisam de manutenção?', 'Sim. A frequência depende do crescimento das unhas, da técnica utilizada e da avaliação profissional.'],
   ['Posso fazer esmaltação em gel sem alongamento?', 'Sim. A esmaltação em gel também pode ser realizada sobre as unhas naturais.'],
+  ['Vocês removem unhas de gel feitas em outro salão?', 'Sim. A remoção de gel feito em outro salão tem custo adicional de R$ 50,00, porque exige uma avaliação e uma retirada cuidadosa para proteger a unha natural. Informe no agendamento.'],
   ['Como agendar um horário?', 'Entre em contato pelo WhatsApp e informe o serviço desejado.'],
 ]
 
