@@ -138,7 +138,7 @@ const resultados = [
   { src: '/images/unhas-resultado-23.webp', alt: 'Unhas quadradas em tom ameixa com acabamento brilhante' },
   { src: '/images/unhas-resultado-24.webp', alt: 'Unhas curtas com esmalte azul e acabamento brilhante' },
   { src: '/images/unhas-resultado-25.webp', alt: 'Unhas curtas com esmalte verde-acinzentado' },
-  { src: '/images/unhas-resultado-26.webp', alt: 'Pedicure com esmalte claro e francesinha branca' },
+  { src: '/images/unhas-resultado-27.webp', alt: 'Pedicure com esmalte claro e francesinha branca' },
   { src: '/images/unhas-resultado-18.webp', alt: 'Unhas amendoadas com francesinha branca sobre enfeite vermelho' },
   { src: '/images/unhas-resultado-19.webp', alt: 'Francesinha branca em unhas amendoadas, vista das duas mãos' },
   { src: '/images/unhas-resultado-20.webp', alt: 'Detalhe das unhas com francesinha branca e acabamento brilhante' },
