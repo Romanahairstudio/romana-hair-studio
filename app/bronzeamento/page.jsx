@@ -2,8 +2,8 @@ import HeaderBooking from '../HeaderBooking'
 import OnlineBooking from '../OnlineBooking'
 
 export const metadata = {
-  title: 'Bronzeamento na Vila Romana | Romana Bronze',
-  description: 'Bronzeamento e massagem bronzeadora na Vila Romana, Lapa. Massagem corporal com autobronzeador e esfoliação inclusa: R$ 250 por sessão de 1h30. Agende no Romana.',
+  title: 'Bronzeamento na Lapa e Vila Romana | Romana Hair Studio',
+  description: 'Bronzeamento e massagem bronzeadora na Lapa e Vila Romana. Massagem corporal com autobronzeador e esfoliação inclusa: R$ 250 por sessão de 1h30. Agende no Romana.',
   alternates: { canonical: '/bronzeamento' },
 }
 
