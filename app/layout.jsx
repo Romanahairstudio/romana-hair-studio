@@ -84,6 +84,11 @@ export default function RootLayout({ children }) {
                 value: 1.0,
                 currency: 'BRL'
               });
+              send('event', 'clique_whatsapp', {
+                send_to: 'G-6JC8Y63VLR',
+                link_url: whatsapp.href,
+                page_path: window.location.pathname
+              });
               return;
             }
             send('event', 'conversion', {
