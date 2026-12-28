@@ -5,7 +5,7 @@ const btn = 'inline-flex justify-center rounded-2xl bg-[#465947] px-8 py-4 text-
 const btnSec = 'inline-flex justify-center rounded-2xl border border-[#465947] px-8 py-4 text-[#465947] font-extrabold hover:bg-[#465947] hover:text-white transition'
 
 // Página de serviço com resultados reais (antes e depois), valores e agendamento.
-export default function ServicoPage({ schema, whatsapp, eyebrow, titulo, destaque, intro, capa, servicos, resultadosTitulo, resultados, precos, observacao, relacionado, tecnicas }) {
+export default function ServicoPage({ schema, whatsapp, eyebrow, titulo, destaque, intro, capa, servicos, resultadosTitulo, resultados, precos, observacao, relacionado, tecnicas, children }) {
   return (
     <main className="min-h-screen bg-[#faf7f2] text-[#352e2a]">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
@@ -63,6 +63,8 @@ export default function ServicoPage({ schema, whatsapp, eyebrow, titulo, destaqu
           </div>
         </div>
       </section>}
+
+      {children}
 
       <section id="resultados" className="px-5 lg:px-10 py-20 scroll-mt-6">
         <div className="max-w-[1260px] mx-auto">
