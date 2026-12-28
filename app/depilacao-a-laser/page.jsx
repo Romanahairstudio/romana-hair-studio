@@ -4,7 +4,7 @@ import LaserSchedule from './LaserSchedule'
 import styles from '../home.module.css'
 
 const title = 'Depilação a Laser na Lapa | Romana Hair Studio'
-const description = 'Depilação a laser feminina e masculina na Vila Romana, região da Lapa. Veja preços por área, sessões avulsas e pacotes de cinco sessões, além da tabela de depilação com cera, no Romana Hair Studio.'
+const description = 'Depilação a laser feminina e masculina na Lapa, Vila Romana. Veja preços por área, sessões avulsas e pacotes de cinco sessões, além da tabela de depilação com cera, no Romana Hair Studio.'
 export const metadata = { title, description, alternates: { canonical: '/depilacao-a-laser' }, openGraph: { title, description, url: '/depilacao-a-laser', type: 'website' } }
 const url = 'https://www.romanahairstudio.com.br/depilacao-a-laser'
 const whatsapp = 'https://wa.me/5511961990862?text=' + encodeURIComponent('Olá! Vim pela página de depilação a laser do Romana e gostaria de consultar avaliação, áreas atendidas e valores do laser Ácrus.')
@@ -61,7 +61,7 @@ export default function LaserPage() {
       <div className="grid lg:grid-cols-2 gap-12 items-center">
         <div>
           <p className={styles.eyebrow}>ROMANA HAIR STUDIO · SÃO PAULO</p>
-          <h1 className="font-serif text-5xl sm:text-6xl leading-tight">Depilação a laser<br /><em>na Vila Romana.</em></h1>
+          <h1 className="font-serif text-5xl sm:text-6xl leading-tight">Depilação a laser<br /><em>na Lapa, Vila Romana.</em></h1>
           <p className="text-lg leading-relaxed text-[#62594f] mt-7">Depilação a laser feminina e masculina na região da Lapa, com sessões avulsas e pacotes de cinco sessões por área. Consulte os preços e as próximas datas de atendimento.</p>
           <div className="mt-5 rounded-2xl border border-[#465947]/25 bg-[#dce5da]/50 p-4 text-[#465947]">
             <p className="text-sm font-semibold mb-1">Sessão avulsa feminina</p>
@@ -71,7 +71,7 @@ export default function LaserPage() {
             <a className={styles.button} href="#valores">Ver preços por área</a>
             <a className={styles.button} href={whatsappDatas} target="_blank" rel="noreferrer">Consultar próximas datas ↗</a>
           </div>
-          <p className={styles.heroNote}>Rua Roma, 236 · Vila Romana · Região da Lapa · São Paulo</p>
+          <p className={styles.heroNote}>Rua Roma, 236 · Lapa, Vila Romana · São Paulo</p>
         </div>
       <figure className="w-full max-w-[400px] mx-auto overflow-hidden rounded-3xl bg-white"><img src="/images/home/card-depilacao-laser-e-cera.webp" alt="Aplicador de laser e recipiente com cera depilatória e espátula" width={400} height={400} fetchPriority="high" className="w-full h-auto" /></figure></div>
     </section>
@@ -114,8 +114,8 @@ export default function LaserPage() {
     </div></section>
     <section id="cuidados" className="bg-[#dce5da]/50"><div className={styles.section}><p className={styles.eyebrow}>SEU ATENDIMENTO</p><h2 className="font-serif text-4xl mb-9">Cuidados em cada etapa.</h2><div className="grid md:grid-cols-3 gap-5">{[['Antes da sessão', 'Informe medicamentos, condições de saúde, sensibilidade da pele, tatuagens e bronzeamento recente. Peça orientações sobre preparo e remoção dos pelos; evite cera e pinça conforme orientação profissional.'], ['Durante a aplicação', 'A avaliação orienta a aplicação e o uso de proteção ocular adequada. O atendimento deve respeitar a resposta da pele e as instruções do fabricante.'], ['Depois da sessão', 'Siga as orientações de proteção solar e cuidados com a região. Pode haver vermelhidão ou sensibilidade passageira. Avise a equipe em caso de reação intensa ou persistente.']].map(([t,p]) => <article key={t} className={card}><h3 className="font-serif text-2xl mb-4">{t}</h3><p className="text-[#62594f] leading-relaxed">{p}</p></article>)}</div></div></section>
     <section id="duvidas" className={styles.section}><div className="max-w-3xl mx-auto"><p className={styles.eyebrow}>DÚVIDAS FREQUENTES</p><h2 className="font-serif text-4xl mb-8">Antes de começar.</h2>{perguntas.map(([q,a]) => <details key={q} className="border-b border-[#465947]/20 py-5"><summary className="cursor-pointer font-semibold text-[#465947] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">{q}</summary><p className="text-[#62594f] mt-4 leading-relaxed">{a}</p></details>)}</div></section>
-    <section id="contato" className={styles.contact}><div><p className={styles.eyebrow}>DEPILAÇÃO A LASER NA REGIÃO DA LAPA</p><h2>Vamos conversar<br /><em>sobre o seu cuidado?</em></h2><p>Consulte áreas atendidas, valores e próximos horários para laser no Romana Hair Studio.</p><p>Rua Roma, 236 · Vila Romana · São Paulo/SP<br />Terça a sexta, 10h às 19h · Sábado, 9h às 19h<br />Consulte a agenda específica de laser.</p><div className={styles.actions}><a className={styles.button} href={whatsapp} target="_blank" rel="noreferrer">Falar sobre depilação a laser ↗</a></div></div><iframe title="Localização do Romana Hair Studio na Vila Romana" loading="lazy" src="https://www.google.com/maps?q=Rua+Roma,+236+-+São+Paulo&output=embed" /></section>
-    <footer className={styles.footer}><a href="/" className={styles.logo}>Romana<span>Hair Studio</span></a><p>Beleza e cuidado na Vila Romana.</p><div><a href="/">Página inicial</a><a href={whatsapp} target="_blank" rel="noreferrer">(11) 96199-0862</a></div></footer>
+    <section id="contato" className={styles.contact}><div><p className={styles.eyebrow}>DEPILAÇÃO A LASER NA REGIÃO DA LAPA</p><h2>Vamos conversar<br /><em>sobre o seu cuidado?</em></h2><p>Consulte áreas atendidas, valores e próximos horários para laser no Romana Hair Studio.</p><p>Rua Roma, 236 · Lapa, Vila Romana · São Paulo/SP<br />Terça a sexta, 10h às 19h · Sábado, 9h às 19h<br />Consulte a agenda específica de laser.</p><div className={styles.actions}><a className={styles.button} href={whatsapp} target="_blank" rel="noreferrer">Falar sobre depilação a laser ↗</a></div></div><iframe title="Localização do Romana Hair Studio na Lapa, Vila Romana" loading="lazy" src="https://www.google.com/maps?q=Rua+Roma,+236+-+São+Paulo&output=embed" /></section>
+    <footer className={styles.footer}><a href="/" className={styles.logo}>Romana<span>Hair Studio</span></a><p>Beleza e cuidado na Lapa, Vila Romana.</p><div><a href="/">Página inicial</a><a href={whatsapp} target="_blank" rel="noreferrer">(11) 96199-0862</a></div></footer>
     <a className={styles.mobileBooking} href={whatsapp} target="_blank" rel="noreferrer">Consultar depilação a laser ↗</a>
   </main>
 }

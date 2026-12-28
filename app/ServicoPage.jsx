@@ -92,10 +92,10 @@ export default function ServicoPage({ schema, whatsapp, eyebrow, titulo, destaqu
       </section>
 
       <section className="max-w-[1260px] mx-auto px-5 lg:px-10 py-16 grid md:grid-cols-2 gap-10">
-        <div><h2 className="font-serif text-3xl mb-5">Venha ao Romana</h2><p className="text-[#62594f] leading-relaxed">Rua Roma, 236, Vila Romana, Lapa · São Paulo/SP.<br />Terça a sexta, das 10h às 19h.<br />Sábado, das 9h às 19h.<br />Estacionamento gratuito no local.</p><a href="https://maps.app.goo.gl/PTYUY4BER2vXNS6g9" target="_blank" rel="noreferrer" className="inline-block mt-5 font-bold text-[#465947] underline underline-offset-4">Como chegar</a></div>
+        <div><h2 className="font-serif text-3xl mb-5">Venha ao Romana</h2><p className="text-[#62594f] leading-relaxed">Rua Roma, 236 · Lapa, Vila Romana · São Paulo/SP.<br />Terça a sexta, das 10h às 19h.<br />Sábado, das 9h às 19h.<br />Estacionamento gratuito no local.</p><a href="https://maps.app.goo.gl/PTYUY4BER2vXNS6g9" target="_blank" rel="noreferrer" className="inline-block mt-5 font-bold text-[#465947] underline underline-offset-4">Como chegar</a></div>
         <div className="rounded-3xl bg-[#dce5da] p-8"><h2 className="font-serif text-3xl mb-4">{relacionado.titulo}</h2><p className="text-[#4f5b4c] leading-relaxed mb-6">{relacionado.texto}</p><a href={relacionado.href} className={btnSec}>{relacionado.link}</a></div>
       </section>
-      <footer className="border-t border-[#352e2a]/15 px-5 py-8 text-center text-sm text-[#62594f]">Romana Hair Studio · Rua Roma, 236 · Vila Romana, São Paulo</footer>
+      <footer className="border-t border-[#352e2a]/15 px-5 py-8 text-center text-sm text-[#62594f]">Romana Hair Studio · Rua Roma, 236 · Lapa, Vila Romana · São Paulo</footer>
     </main>
   )
 }

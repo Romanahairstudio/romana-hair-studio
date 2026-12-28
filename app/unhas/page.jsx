@@ -3,9 +3,9 @@ import HeaderBooking from '../HeaderBooking'
 import OnlineBooking from '../OnlineBooking'
 
 export const metadata = {
-  title: 'Manicure e Unhas de Gel na Lapa e Vila Romana | Romana',
-  description: 'Manicure R$ 45, pedicure R$ 50, spa dos pés e unhas de gel na Lapa (Vila Romana). Alongamento por R$ 200. Veja valores e resultados e agende no Romana.',
-  openGraph: { title: 'Manicure e Unhas de Gel na Lapa e Vila Romana | Romana', description: 'Manicure R$ 45, pedicure R$ 50, spa dos pés e unhas de gel na Lapa (Vila Romana). Alongamento por R$ 200. Veja valores e resultados e agende no Romana.' },
+  title: 'Manicure e Unhas de Gel na Lapa, Vila Romana | Romana',
+  description: 'Manicure R$ 45, pedicure R$ 50, spa dos pés e unhas de gel na Lapa, Vila Romana. Alongamento por R$ 200. Veja valores e resultados e agende no Romana.',
+  openGraph: { title: 'Manicure e Unhas de Gel na Lapa, Vila Romana | Romana', description: 'Manicure R$ 45, pedicure R$ 50, spa dos pés e unhas de gel na Lapa, Vila Romana. Alongamento por R$ 200. Veja valores e resultados e agende no Romana.' },
   alternates: { canonical: 'https://www.romanahairstudio.com.br/unhas' },
 }
 
@@ -14,7 +14,7 @@ const serviceSchema = {
   "@type": "Service",
   "@id": "https://www.romanahairstudio.com.br/unhas#service",
   "name": "Manicure, pedicure e unhas de gel",
-  "description": "Manicure, pedicure, spa dos pés, plástica dos pés, alongamento em gel, manutenção, esmaltação em gel, banho de gel e blindagem de unhas na Vila Romana, Lapa.",
+  "description": "Manicure, pedicure, spa dos pés, plástica dos pés, alongamento em gel, manutenção, esmaltação em gel, banho de gel e blindagem de unhas na Lapa, Vila Romana.",
   "url": "https://www.romanahairstudio.com.br/unhas",
   "provider": {
     "@id": "https://www.romanahairstudio.com.br/#business"
@@ -191,9 +191,9 @@ export default function UnhasPage() {
       <section className="relative z-10 px-5 lg:px-10 py-16 lg:py-24">
         <div className="max-w-[1260px] mx-auto grid lg:grid-cols-[0.95fr_1.05fr] gap-12 lg:gap-16 items-center">
           <div>
-            <p className="text-[#465947] uppercase tracking-[0.3em] text-sm font-bold mb-5">Romana Hair Studio · Vila Romana</p>
-            <h1 className="font-serif text-5xl sm:text-6xl lg:text-[72px] leading-[1.04] tracking-[-0.035em] mb-7">Manicure, pedicure e <span className="italic text-[#465947]">unhas de gel</span> na Vila Romana</h1>
-            <p className="max-w-xl text-[#62594f] text-lg lg:text-xl leading-relaxed mb-8">Manicure, pedicure e unhas de gel na Vila Romana, Lapa. Manicure por R$ 45, pedicure por R$ 50, spa e plástica dos pés, além de alongamento com Molde F1, banho de gel, blindagem e esmaltação em gel.</p>
+            <p className="text-[#465947] uppercase tracking-[0.3em] text-sm font-bold mb-5">Romana Hair Studio · Lapa, Vila Romana</p>
+            <h1 className="font-serif text-5xl sm:text-6xl lg:text-[72px] leading-[1.04] tracking-[-0.035em] mb-7">Manicure, pedicure e <span className="italic text-[#465947]">unhas de gel</span> na Lapa, Vila Romana</h1>
+            <p className="max-w-xl text-[#62594f] text-lg lg:text-xl leading-relaxed mb-8">Manicure, pedicure e unhas de gel na Lapa, Vila Romana. Manicure por R$ 45, pedicure por R$ 50, spa e plástica dos pés, além de alongamento com Molde F1, banho de gel, blindagem e esmaltação em gel.</p>
             <div className="flex flex-wrap items-start gap-4">
               <a href="#resultados" className="inline-flex justify-center rounded-2xl border border-[#465947] px-8 py-4 text-[#465947] font-extrabold hover:bg-[#465947] hover:text-white transition">Ver resultados reais</a>
               <BotaoWhatsapp>Agendar pelo WhatsApp</BotaoWhatsapp>
@@ -277,14 +277,14 @@ export default function UnhasPage() {
       <section className="relative z-10 px-5 lg:px-10 pb-24">
         <div className="max-w-[1260px] mx-auto border-t border-[#352e2a]/15 pt-12 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6">
           <div>
-            <p className="text-[#465947] uppercase tracking-[0.25em] text-sm font-bold mb-3">Seu atendimento na Vila Romana</p>
+            <p className="text-[#465947] uppercase tracking-[0.25em] text-sm font-bold mb-3">Seu atendimento na Lapa, Vila Romana</p>
             <h2 className="font-serif text-3xl lg:text-4xl">Vamos cuidar das suas unhas?</h2>
-            <p className="text-[#62594f] mt-3 max-w-xl">Rua Roma, 236 — Lapa, São Paulo/SP. Terça a sexta, das 10h às 19h; sábado, das 9h às 19h.</p>
+            <p className="text-[#62594f] mt-3 max-w-xl">Rua Roma, 236 · Lapa, Vila Romana · São Paulo/SP. Terça a sexta, das 10h às 19h; sábado, das 9h às 19h.</p>
           </div>
           <div className="flex flex-wrap items-start gap-4"><BotaoWhatsapp secundario>Agendar pelo WhatsApp</BotaoWhatsapp><OnlineBooking /></div>
         </div>
       </section>
-      <footer className="relative z-10 border-t border-[#352e2a]/15 px-5 py-8 text-center text-sm text-[#62594f]">Romana Hair Studio · Rua Roma, 236 — Lapa, São Paulo/SP</footer>
+      <footer className="relative z-10 border-t border-[#352e2a]/15 px-5 py-8 text-center text-sm text-[#62594f]">Romana Hair Studio · Rua Roma, 236 · Lapa, Vila Romana · São Paulo/SP</footer>
     </main>
   )
 }

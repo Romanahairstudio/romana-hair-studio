@@ -3,9 +3,9 @@ import LaserDayFaixa from './LaserDayFaixa'
 import OnlineBooking from './OnlineBooking'
 
 export const metadata = {
-  title: 'Salão de Beleza na Lapa e Vila Romana | Romana Hair Studio',
-  description: 'Salão de beleza na Lapa (Vila Romana): cabeleireiro, manicure, Mega Hair e estética na Rua Roma, 236, com estacionamento grátis. Agende pelo WhatsApp.',
-  openGraph: { title: 'Salão de Beleza na Lapa e Vila Romana | Romana Hair Studio', description: 'Salão de beleza na Lapa (Vila Romana): cabeleireiro, manicure, Mega Hair e estética na Rua Roma, 236, com estacionamento grátis. Agende pelo WhatsApp.' },
+  title: 'Salão de Beleza na Lapa, Vila Romana | Romana Hair Studio',
+  description: 'Salão de beleza na Lapa, Vila Romana: cabeleireiro, manicure, Mega Hair e estética na Rua Roma, 236, com estacionamento grátis. Agende pelo WhatsApp.',
+  openGraph: { title: 'Salão de Beleza na Lapa, Vila Romana | Romana Hair Studio', description: 'Salão de beleza na Lapa, Vila Romana: cabeleireiro, manicure, Mega Hair e estética na Rua Roma, 236, com estacionamento grátis. Agende pelo WhatsApp.' },
   alternates: { canonical: '/' },
 }
 
@@ -60,9 +60,9 @@ export default function RomanaHairLandingPage() {
 
       <section id="inicio" className={styles.hero}>
         <div id="conteudo" className={styles.heroText}>
-          <h1 className={styles.eyebrow}>SALÃO DE BELEZA NA VILA ROMANA, LAPA</h1>
+          <h1 className={styles.eyebrow}>SALÃO DE BELEZA NA LAPA, VILA ROMANA</h1>
           <p className={styles.heroTitle}>Sua beleza.<br />Seu estilo.<br /><em>Seu momento.</em></p>
-          <p className={styles.intro}>Um espaço para cuidar de você na Vila Romana, Lapa. Conheça nossos serviços de cabelo, unhas e estética e encontre seu próximo momento de beleza.</p>
+          <p className={styles.intro}>Um espaço para cuidar de você na Lapa, Vila Romana. Conheça nossos serviços de cabelo, unhas e estética e encontre seu próximo momento de beleza.</p>
           <div className={styles.actions}>
             <a className={styles.button} href={whatsapp} target="_blank" rel="noreferrer">Agendar pelo WhatsApp <span aria-hidden="true">↗</span></a>
             <OnlineBooking />
@@ -71,7 +71,7 @@ export default function RomanaHairLandingPage() {
           <p className={styles.heroNote}>Cabelo, unhas e bem-estar. Tudo pertinho de você.</p>
         </div>
         <div className={styles.heroVisual}>
-          <Image className={styles.heroImage} src="/images/home/fachada-romana-letreiro.webp" alt="Fachada e entrada do Romana Hair Studio na Rua Roma, 236, Vila Romana, São Paulo" width={762} height={1020} sizes="(max-width: 768px) 90vw, (max-width: 1200px) 45vw, 620px" priority />
+          <Image className={styles.heroImage} src="/images/home/fachada-romana-letreiro.webp" alt="Fachada e entrada do Romana Hair Studio na Rua Roma, 236, Lapa, Vila Romana, São Paulo" width={762} height={1020} sizes="(max-width: 768px) 90vw, (max-width: 1200px) 45vw, 620px" priority />
           <span className={styles.photoCaption}>CUIDADO EM CADA DETALHE</span>
         </div>
       </section>
@@ -113,10 +113,10 @@ export default function RomanaHairLandingPage() {
       </section>
 
       <section id="contato" className={styles.contact}>
-        <div><p className={styles.eyebrow}>PERTINHO DE VOCÊ</p><h2>Seu próximo momento<br /><em>de cuidado começa aqui.</em></h2><p>Rua Roma, 236 — Lapa, São Paulo/SP<br />CEP 05050-090</p><p>Terça a sexta, 10h às 19h<br />Sábado, 9h às 19h</p><div className={styles.actions}><a className={styles.button} href={whatsapp} target="_blank" rel="noreferrer">Agendar pelo WhatsApp ↗</a><OnlineBooking /><a className={styles.textLink} href="https://maps.app.goo.gl/PTYUY4BER2vXNS6g9" target="_blank" rel="noreferrer">Como chegar ↗</a></div></div>
+        <div><p className={styles.eyebrow}>PERTINHO DE VOCÊ</p><h2>Seu próximo momento<br /><em>de cuidado começa aqui.</em></h2><p>Rua Roma, 236 · Lapa, Vila Romana · São Paulo/SP<br />CEP 05050-090</p><p>Terça a sexta, 10h às 19h<br />Sábado, 9h às 19h</p><div className={styles.actions}><a className={styles.button} href={whatsapp} target="_blank" rel="noreferrer">Agendar pelo WhatsApp ↗</a><OnlineBooking /><a className={styles.textLink} href="https://maps.app.goo.gl/PTYUY4BER2vXNS6g9" target="_blank" rel="noreferrer">Como chegar ↗</a></div></div>
         <iframe title="Mapa Romana Hair Studio" loading="lazy" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3658.2736842771437!2d-46.70158538835646!3d-23.52265687873811!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cef86ffd3a9b3d%3A0xa83cce0dd5e05669!2sRomana%20Hair%20Studio!5e0!3m2!1spt-BR!2sus!4v1793401486434!5m2!1spt-BR!2sus" />
       </section>
-      <footer className={styles.footer}><a href="#inicio" className={styles.logo}>Romana<span>Hair Studio</span></a><p>Beleza, cuidado e bem-estar na Vila Romana, Lapa.</p><div><a href={whatsapp} target="_blank" rel="noreferrer">(11) 96199-0862</a><a href="https://www.instagram.com/romanahairstudio/" target="_blank" rel="noreferrer">@romanahairstudio ↗</a></div></footer>
+      <footer className={styles.footer}><a href="#inicio" className={styles.logo}>Romana<span>Hair Studio</span></a><p>Beleza, cuidado e bem-estar na Lapa, Vila Romana.</p><div><a href={whatsapp} target="_blank" rel="noreferrer">(11) 96199-0862</a><a href="https://www.instagram.com/romanahairstudio/" target="_blank" rel="noreferrer">@romanahairstudio ↗</a></div></footer>
       <a className={styles.mobileBooking} href={whatsapp} target="_blank" rel="noreferrer">Agende seu momento pelo WhatsApp ↗</a>
     </main>
   )
