@@ -1,5 +1,6 @@
 import ServicoPage from '../ServicoPage'
 import Micropigmentacao from './Micropigmentacao'
+import BrowLamination from './BrowLamination'
 
 const descricao = 'Design de sobrancelha e micropigmentação na Vila Romana, Lapa. Conheça o procedimento, veja resultados reais e agende sua avaliação no Romana Hair Studio.'
 
@@ -63,6 +64,7 @@ export default function SobrancelhaPage() {
     observacao="A técnica indicada é definida com a profissional no atendimento."
     relacionado={{ titulo: 'Cílios também', texto: 'Complete o olhar com alongamento de cílios ou lash lifting.', href: '/cilios', link: 'Ver cílios' }}
   >
+    <BrowLamination />
     <Micropigmentacao />
   </ServicoPage>
 }
