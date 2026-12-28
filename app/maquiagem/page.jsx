@@ -1,7 +1,7 @@
 import HeaderBooking from '../HeaderBooking'
 
 const title = 'Maquiagem Profissional na Lapa | Romana Hair Studio'
-const description = 'Maquiagem profissional na Vila Romana, São Paulo, para festas, casamentos e formaturas: express por R$ 250 e completa por R$ 300. Veja trabalhos reais e agende.'
+const description = 'Maquiagem profissional na Lapa, Vila Romana, São Paulo, para festas, casamentos e formaturas: express por R$ 250 e completa por R$ 300. Veja trabalhos reais e agende.'
 
 export const metadata = {
   title,
@@ -22,7 +22,7 @@ const serviceSchema = {
   "@id": "https://www.romanahairstudio.com.br/maquiagem#service",
   "name": "Maquiagem profissional",
   "serviceType": "Maquiagem",
-  "description": "Maquiagem profissional para festas, casamentos, formaturas e ocasiões especiais no Romana Hair Studio, Vila Romana, São Paulo.",
+  "description": "Maquiagem profissional para festas, casamentos, formaturas e ocasiões especiais no Romana Hair Studio, Lapa, Vila Romana, São Paulo.",
   "url": "https://www.romanahairstudio.com.br/maquiagem",
   "provider": {
     "@id": "https://www.romanahairstudio.com.br/#business"
@@ -56,7 +56,7 @@ const perguntas = [
   },
   {
     q: 'Onde fica o salão? Tem estacionamento?',
-    a: 'Estamos na Rua Roma, 236, na Vila Romana, perto da Lapa, de Perdizes e de Pinheiros. Temos estacionamento gratuito no local.',
+    a: 'Estamos na Rua Roma, 236, na Lapa, Vila Romana, com estacionamento gratuito no local.',
   },
   {
     q: 'Quais as formas de pagamento?',
@@ -115,8 +115,8 @@ export default function MaquiagemPage() {
       <section className="relative z-10 px-5 lg:px-10 py-16 lg:py-24">
         <div className="max-w-[1260px] mx-auto grid lg:grid-cols-[0.95fr_1.05fr] gap-12 lg:gap-16 items-center">
           <div>
-            <p className="text-[#465947] uppercase tracking-[0.3em] text-sm font-bold mb-5">Romana Hair Studio · Vila Romana</p>
-            <h1 className="font-serif text-5xl sm:text-6xl lg:text-[78px] leading-[0.97] tracking-[-0.035em] mb-7">Maquiagem profissional <span className="block italic text-[#465947]">na Vila Romana.</span></h1>
+            <p className="text-[#465947] uppercase tracking-[0.3em] text-sm font-bold mb-5">Romana Hair Studio · Lapa, Vila Romana</p>
+            <h1 className="font-serif text-5xl sm:text-6xl lg:text-[78px] leading-[0.97] tracking-[-0.035em] mb-7">Maquiagem profissional <span className="block italic text-[#465947]">na Lapa, Vila Romana.</span></h1>
             <p className="max-w-xl text-[#62594f] text-lg lg:text-xl leading-relaxed mb-8">Uma produção pensada para destacar seus traços e combinar com você no seu momento especial. Fazemos maquiagem para festas, casamentos, formaturas e comemorações no Romana Hair Studio, na Rua Roma, com estacionamento gratuito.</p>
             <div className="flex flex-col sm:flex-row gap-4">
               <a href="#resultados" className="inline-flex justify-center rounded-2xl border border-[#465947] px-8 py-5 text-[#465947] font-extrabold uppercase tracking-wide hover:bg-[#465947] hover:text-white transition">Ver maquiagens</a>
@@ -209,7 +209,7 @@ export default function MaquiagemPage() {
           <a href="/cilios" className="text-[#465947] font-bold hover:text-[#352e2a]">Cílios</a>
           <a href="/unhas" className="text-[#465947] font-bold hover:text-[#352e2a]">Unhas</a>
         </nav>
-        Romana Hair Studio · Rua Roma, 236 · Vila Romana, São Paulo
+        Romana Hair Studio · Rua Roma, 236 · Lapa, Vila Romana · São Paulo
       </footer>
     </main>
   )

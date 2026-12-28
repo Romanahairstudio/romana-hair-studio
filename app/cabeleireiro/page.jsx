@@ -2,7 +2,7 @@ import HeaderBooking from '../HeaderBooking'
 
 export const metadata = {
   title: 'Cabeleireiro e Trancista na Lapa | Romana Hair Studio',
-  description: 'Corte feminino R$ 160, escova a partir de R$ 100, progressiva a partir de R$ 310, luzes e mechas a partir de R$ 599, balayage a partir de R$ 450, coloração a partir de R$ 250, hidratação a partir de R$ 180, tranças a partir de R$ 150 e corte masculino R$ 85 na Vila Romana, Lapa. Agende pelo WhatsApp.',
+  description: 'Corte feminino R$ 160, escova a partir de R$ 100, progressiva a partir de R$ 310, luzes e mechas a partir de R$ 599, balayage a partir de R$ 450, coloração a partir de R$ 250, hidratação a partir de R$ 180, tranças a partir de R$ 150 e corte masculino R$ 85 na Lapa, Vila Romana. Agende pelo WhatsApp.',
   alternates: { canonical: '/cabeleireiro' },
 }
 
@@ -73,7 +73,7 @@ export default function CabeleireiroPage() {
       <section className="max-w-[1260px] mx-auto px-5 lg:px-10 py-16 lg:py-24 grid lg:grid-cols-2 gap-10 items-center">
         <div>
           <p className="text-[#465947] uppercase tracking-[0.2em] text-sm font-bold mb-5">Seu próximo visual começa aqui</p>
-          <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl leading-tight">Cabeleireiro na <span className="italic text-[#465947]">Vila Romana, Lapa</span></h1>
+          <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl leading-tight">Cabeleireiro na <span className="italic text-[#465947]">Lapa, Vila Romana</span></h1>
           <p className="mt-6 text-lg leading-relaxed text-[#62594f]">Um novo corte, uma mudança de cor ou um cuidado para os seus fios. No Romana Hair Studio, você conversa com a equipe e escolhe o próximo passo para seu cabelo.</p>
           <div className="mt-8"><a href={whatsapp} target="_blank" rel="noreferrer" className={button}>Consultar valores e agendar</a></div>
           <a href="/resultados-cortes" className="inline-block mt-5 text-[#465947] font-bold underline underline-offset-4">Veja os resultados do Romana</a>
@@ -110,7 +110,7 @@ export default function CabeleireiroPage() {
       <section id="trancas" className="max-w-[1260px] mx-auto px-5 lg:px-10 pb-20 scroll-mt-6">
         <div className="rounded-3xl bg-[#dce5da] p-8 lg:p-12 grid md:grid-cols-[1.4fr_1fr] gap-8 items-center">
           <div>
-            <p className="text-[#465947] uppercase tracking-[0.2em] text-sm font-bold mb-4">Trancista na Vila Romana</p>
+            <p className="text-[#465947] uppercase tracking-[0.2em] text-sm font-bold mb-4">Trancista na Lapa, Vila Romana</p>
             <h2 className="font-serif text-4xl mb-5">Tranças a partir de R$ 150</h2>
             <p className="text-[#4f5b4c] leading-relaxed">Nossa trancista faz diferentes estilos de tranças. Conte qual modelo, comprimento e volume você deseja, ou mande uma foto de referência, e a equipe confirma o valor e o tempo do atendimento.</p>
           </div>
@@ -125,9 +125,9 @@ export default function CabeleireiroPage() {
 
       <section className="max-w-[1260px] mx-auto px-5 lg:px-10 pb-20 grid md:grid-cols-2 gap-10">
         <div><h2 className="font-serif text-3xl mb-5">Como agendar?</h2><p className="text-[#62594f] leading-relaxed mb-6">Envie uma mensagem pelo WhatsApp com o serviço desejado. Se tiver uma referência de corte ou cor, compartilhe com a recepção para consultar valores e disponibilidade da equipe.</p><a href={whatsapp} target="_blank" rel="noreferrer" className={button}>Falar com a recepção</a></div>
-        <div><h2 className="font-serif text-3xl mb-5">Venha ao Romana</h2><p className="text-[#62594f] leading-relaxed">Rua Roma, 236, esquina com a Rua Cipião.<br />Na Vila Romana, Lapa · São Paulo/SP.<br />Terça a sexta, das 10h às 19h.<br />Sábado, das 9h às 19h.</p><a href="https://maps.app.goo.gl/PTYUY4BER2vXNS6g9" target="_blank" rel="noreferrer" className="inline-block mt-5 font-bold text-[#465947] underline underline-offset-4">Como chegar ao Romana</a></div>
+        <div><h2 className="font-serif text-3xl mb-5">Venha ao Romana</h2><p className="text-[#62594f] leading-relaxed">Rua Roma, 236, esquina com a Rua Cipião.<br />Na Lapa, Vila Romana · São Paulo/SP.<br />Terça a sexta, das 10h às 19h.<br />Sábado, das 9h às 19h.</p><a href="https://maps.app.goo.gl/PTYUY4BER2vXNS6g9" target="_blank" rel="noreferrer" className="inline-block mt-5 font-bold text-[#465947] underline underline-offset-4">Como chegar ao Romana</a></div>
       </section>
-      <footer className="border-t border-[#352e2a]/15 px-5 py-8 text-center text-sm text-[#62594f]">Romana Hair Studio · Rua Roma, 236 · Na Vila Romana, Lapa</footer>
+      <footer className="border-t border-[#352e2a]/15 px-5 py-8 text-center text-sm text-[#62594f]">Romana Hair Studio · Rua Roma, 236 · Na Lapa, Vila Romana</footer>
     </main>
   )
 }

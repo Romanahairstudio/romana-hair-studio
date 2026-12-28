@@ -2,7 +2,7 @@ import HeaderBooking from '../HeaderBooking'
 
 export const metadata = {
   title: 'Fotos de Cortes Femininos e Masculinos na Lapa | Romana',
-  description: 'Veja fotos reais de cortes femininos e masculinos, coloração e penteados feitos no Romana Hair Studio, na Lapa (Vila Romana). Agende pelo WhatsApp.',
+  description: 'Veja fotos reais de cortes femininos e masculinos, coloração e penteados feitos no Romana Hair Studio, na Lapa, Vila Romana. Agende pelo WhatsApp.',
   alternates: { canonical: '/resultados-cortes' },
 }
 
@@ -11,7 +11,7 @@ const gallerySchema = {
   "@type": "CollectionPage",
   "@id": "https://www.romanahairstudio.com.br/resultados-cortes#page",
   "name": "Resultados de cortes e penteados | Romana Hair Studio",
-  "description": "Galeria de resultados reais de cortes femininos, masculinos, coloração e penteados na Vila Romana, São Paulo.",
+  "description": "Galeria de resultados reais de cortes femininos, masculinos, coloração e penteados na Lapa, Vila Romana, São Paulo.",
   "url": "https://www.romanahairstudio.com.br/resultados-cortes",
   "about": {
     "@id": "https://www.romanahairstudio.com.br/#business"
@@ -135,9 +135,9 @@ export default function ResultadosCortesPage() {
 
       <section className="relative z-10 px-5 lg:px-10 pt-16 pb-10 lg:pt-24">
         <div className="max-w-[1260px] mx-auto">
-          <p className="text-[#465947] uppercase tracking-[0.28em] text-sm font-bold mb-4">Romana Hair Studio · Vila Romana</p>
+          <p className="text-[#465947] uppercase tracking-[0.28em] text-sm font-bold mb-4">Romana Hair Studio · Lapa, Vila Romana</p>
           <h1 className="font-serif text-5xl sm:text-6xl lg:text-7xl leading-tight max-w-4xl">Resultados <span className="italic text-[#465947]">do Romana</span></h1>
-          <p className="mt-5 max-w-2xl text-[#62594f] text-lg leading-relaxed">Veja fotos reais de cortes femininos e masculinos, coloração e penteados realizados no Romana Hair Studio, na Vila Romana, São Paulo. Inspire-se para seu próximo visual.</p>
+          <p className="mt-5 max-w-2xl text-[#62594f] text-lg leading-relaxed">Veja fotos reais de cortes femininos e masculinos, coloração e penteados realizados no Romana Hair Studio, na Lapa, Vila Romana, São Paulo. Inspire-se para seu próximo visual.</p>
         </div>
       </section>
 
@@ -145,7 +145,7 @@ export default function ResultadosCortesPage() {
         <div className="max-w-[1260px] mx-auto grid grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-5">
           {works.map(({ src, alt }) => (
             <figure key={src} className="aspect-[4/5] rounded-[24px] overflow-hidden bg-[#fffdf9] border border-[#352e2a]/15">
-              <img src={src} alt={`${alt}, Romana Hair Studio, Vila Romana, São Paulo`} loading="lazy" className="w-full h-full object-cover object-top" />
+              <img src={src} alt={`${alt}, Romana Hair Studio, Lapa, Vila Romana, São Paulo`} loading="lazy" className="w-full h-full object-cover object-top" />
             </figure>
           ))}
         </div>
@@ -158,7 +158,7 @@ export default function ResultadosCortesPage() {
           <a href={whatsapp} target="_blank" rel="noreferrer" className="inline-flex rounded-2xl bg-[#465947] px-8 py-4 text-white font-extrabold uppercase tracking-wide hover:scale-105 transition">Agendar pelo WhatsApp</a>
         </div>
       </section>
-      <footer className="relative z-10 border-t border-[#352e2a]/15 px-5 py-8 text-center text-sm text-[#62594f]">Romana Hair Studio · Rua Roma, 236 · Vila Romana, São Paulo</footer>
+      <footer className="relative z-10 border-t border-[#352e2a]/15 px-5 py-8 text-center text-sm text-[#62594f]">Romana Hair Studio · Rua Roma, 236 · Lapa, Vila Romana · São Paulo</footer>
     </main>
   )
 }

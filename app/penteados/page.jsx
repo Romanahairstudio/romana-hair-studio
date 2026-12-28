@@ -1,8 +1,8 @@
 import HeaderBooking from '../HeaderBooking'
 
 export const metadata = {
-  title: 'Penteados na Lapa e Vila Romana | Romana Hair Studio',
-  description: 'Penteados para festas e ocasiões especiais na Vila Romana, São Paulo. Conheça os trabalhos do Romana no Romana Hair Studio e agende.',
+  title: 'Penteados na Lapa, Vila Romana | Romana Hair Studio',
+  description: 'Penteados para festas e ocasiões especiais na Lapa, Vila Romana, São Paulo. Conheça os trabalhos do Romana no Romana Hair Studio e agende.',
   alternates: { canonical: '/penteados' },
 }
 
@@ -11,7 +11,7 @@ const serviceSchema = {
   "@type": "Service",
   "@id": "https://www.romanahairstudio.com.br/penteados#service",
   "name": "Penteados para ocasiões especiais",
-  "description": "Serviço de penteados para festas e ocasiões especiais realizados no Romana Hair Studio, Vila Romana, São Paulo.",
+  "description": "Serviço de penteados para festas e ocasiões especiais realizados no Romana Hair Studio, Lapa, Vila Romana, São Paulo.",
   "url": "https://www.romanahairstudio.com.br/penteados",
   "provider": {
     "@id": "https://www.romanahairstudio.com.br/#business"
@@ -51,7 +51,7 @@ export default function PenteadosPage() {
       <section className="relative z-10 px-5 lg:px-10 py-16 lg:py-24">
         <div className="max-w-[1260px] mx-auto grid lg:grid-cols-[0.95fr_1.05fr] gap-12 lg:gap-16 items-center">
           <div>
-            <p className="text-[#465947] uppercase tracking-[0.3em] text-sm font-bold mb-5">Romana Hair Studio · Vila Romana</p>
+            <p className="text-[#465947] uppercase tracking-[0.3em] text-sm font-bold mb-5">Romana Hair Studio · Lapa, Vila Romana</p>
             <h1 className="font-serif text-5xl sm:text-6xl lg:text-[78px] leading-[0.97] tracking-[-0.035em] mb-7">Penteados para o seu <span className="block italic text-[#465947]">momento especial.</span></h1>
             <p className="max-w-xl text-[#62594f] text-lg lg:text-xl leading-relaxed mb-8">Criamos penteados pensando no seu estilo, na ocasião e em como você quer se sentir. Converse com nossa equipe para planejar sua produção.</p>
             <div className="flex flex-col sm:flex-row gap-4">
@@ -90,7 +90,7 @@ export default function PenteadosPage() {
           <a href={whatsapp} target="_blank" rel="noreferrer" className="inline-flex self-start sm:self-auto rounded-xl border border-[#465947] px-7 py-4 text-[#465947] font-bold hover:bg-[#465947] hover:text-white transition">Agendar pelo WhatsApp</a>
         </div>
       </section>
-      <footer className="relative z-10 border-t border-[#352e2a]/15 px-5 py-8 text-center text-sm text-[#62594f]">Romana Hair Studio · Rua Roma, 236 · Vila Romana, São Paulo</footer>
+      <footer className="relative z-10 border-t border-[#352e2a]/15 px-5 py-8 text-center text-sm text-[#62594f]">Romana Hair Studio · Rua Roma, 236 · Lapa, Vila Romana · São Paulo</footer>
     </main>
   )
 }

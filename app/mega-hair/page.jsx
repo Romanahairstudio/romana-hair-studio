@@ -2,8 +2,8 @@ import HeaderBooking from '../HeaderBooking'
 
 export const metadata = {
   title: 'Mega Hair na Lapa | Aplicação com Cabelo Brasileiro do Sul',
-  description: 'Mega Hair na Lapa (Vila Romana) com cabelo brasileiro do Sul e outros tipos de cabelo. Fita adesiva, microlink, nanocápsulas, ponto americano e queratina. A partir de R$ 2.500, em até 12x.',
-  openGraph: { title: 'Mega Hair na Lapa | Aplicação com Cabelo Brasileiro do Sul', description: 'Mega Hair na Lapa (Vila Romana) com cabelo brasileiro do Sul e outros tipos de cabelo. Fita adesiva, microlink, nanocápsulas, ponto americano e queratina. A partir de R$ 2.500, em até 12x.' },
+  description: 'Mega Hair na Lapa, Vila Romana, com cabelo brasileiro do Sul e outros tipos de cabelo. Fita adesiva, microlink, nanocápsulas, ponto americano e queratina. A partir de R$ 2.500, em até 12x.',
+  openGraph: { title: 'Mega Hair na Lapa | Aplicação com Cabelo Brasileiro do Sul', description: 'Mega Hair na Lapa, Vila Romana, com cabelo brasileiro do Sul e outros tipos de cabelo. Fita adesiva, microlink, nanocápsulas, ponto americano e queratina. A partir de R$ 2.500, em até 12x.' },
   alternates: { canonical: '/mega-hair' },
 }
 
@@ -12,7 +12,7 @@ const serviceSchema = {
   "@type": "Service",
   "@id": "https://www.romanahairstudio.com.br/mega-hair#service",
   "name": "Venda de cabelo, aplicação e manutenção de Mega Hair",
-  "description": "Venda de cabelo brasileiro do Sul, aplicação e manutenção de Mega Hair na Vila Romana, Lapa, São Paulo, com avaliação personalizada.",
+  "description": "Venda de cabelo brasileiro do Sul, aplicação e manutenção de Mega Hair na Lapa, Vila Romana, São Paulo, com avaliação personalizada.",
   "url": "https://www.romanahairstudio.com.br/mega-hair",
   "provider": {
     "@id": "https://www.romanahairstudio.com.br/#business"
@@ -40,9 +40,9 @@ const results = [
   { src: '/images/Cintia2-1.webp', alt: 'Resultado de Mega Hair com acabamento natural' },
   { src: '/images/IMG_3811.webp', alt: 'Resultado de Mega Hair realizado no Romana Hair Studio' },
   { src: '/images/h2.webp', alt: 'Cabelo longo após aplicação de Mega Hair' },
-  { src: '/images/depois-paloma.webp', alt: 'Transformação com Mega Hair na Vila Romana' },
+  { src: '/images/depois-paloma.webp', alt: 'Transformação com Mega Hair na Lapa, Vila Romana' },
   { src: '/images/Mega (2).webp', alt: 'Mega Hair com comprimento e acabamento natural' },
-  { src: '/images/Mega (4).webp', alt: 'Resultado de alongamento capilar na Vila Romana' },
+  { src: '/images/Mega (4).webp', alt: 'Resultado de alongamento capilar na Lapa, Vila Romana' },
   { src: '/images/Mega (6).webp', alt: 'Resultado de Mega Hair com volume e movimento' },
   { src: '/images/Mega (7).webp', alt: 'Cabelo longo após transformação com Mega Hair' },
   { src: '/images/IMG_3916.webp', alt: 'Aplicação de Mega Hair cacheado com acabamento natural' },
@@ -67,7 +67,7 @@ const pricing = [
 
 const care = [
   ['Higienização cuidadosa', 'Orientamos a lavagem e a secagem adequadas para preservar os fios e os pontos de aplicação.'],
-  ['Manutenção programada', 'Fazemos manutenção de Mega Hair na Vila Romana, Lapa. Em geral, o intervalo é de 60 a 90 dias, variando conforme o crescimento do cabelo, a técnica e os cuidados de cada cliente.'],
+  ['Manutenção programada', 'Fazemos manutenção de Mega Hair na Lapa, Vila Romana. Em geral, o intervalo é de 60 a 90 dias, variando conforme o crescimento do cabelo, a técnica e os cuidados de cada cliente.'],
   ['Rotina personalizada', 'Cada cabelo recebe recomendações próprias de escovação, produtos e cuidados em casa.'],
 ]
 
@@ -119,11 +119,11 @@ export default function MegaHairPage() {
           <div>
             <p className="text-[#465947] uppercase tracking-[0.3em] text-sm font-bold mb-5">Romana Hair Studio · São Paulo</p>
             <h1 className="font-serif text-5xl sm:text-6xl lg:text-[78px] leading-[0.96] tracking-[-0.035em] mb-7">
-              Mega Hair na Vila Romana
+              Mega Hair na Lapa, Vila Romana
               <span className="block italic text-[#465947]">Aplicação com cabelo brasileiro do Sul</span>
             </h1>
             <p className="max-w-xl text-[#62594f] text-lg lg:text-xl leading-relaxed mb-9">
-              Alongamento e volume com resultado natural, feito por especialistas na Vila Romana, Lapa. Nosso destaque é o cabelo brasileiro do Sul, e também trabalhamos com outros tipos de cabelo. Técnicas: fita adesiva, microlink, nanocápsulas, ponto americano e queratina. A técnica é indicada na avaliação, conforme o seu cabelo e o resultado que você quer.
+              Alongamento e volume com resultado natural, feito por especialistas na Lapa, Vila Romana. Nosso destaque é o cabelo brasileiro do Sul, e também trabalhamos com outros tipos de cabelo. Técnicas: fita adesiva, microlink, nanocápsulas, ponto americano e queratina. A técnica é indicada na avaliação, conforme o seu cabelo e o resultado que você quer.
             </p>
             <div className="flex flex-wrap gap-4">
               <a href={whatsapp} target="_blank" rel="noreferrer" className="inline-flex justify-center rounded-2xl bg-[#465947] px-8 py-5 text-white font-extrabold uppercase tracking-wide shadow-sm hover:-translate-y-1 transition">
@@ -322,7 +322,7 @@ export default function MegaHairPage() {
         <div className="max-w-[1100px] mx-auto rounded-[34px] border border-[#465947]/35 bg-[#dce5da] p-8 lg:p-14 text-center">
           <p className="text-[#465947] uppercase tracking-[0.28em] text-sm font-bold mb-4">Romana Hair Studio</p>
           <h2 className="font-serif text-4xl lg:text-6xl mb-6">Onde estamos</h2>
-          <p className="text-[#62594f] text-lg max-w-2xl mx-auto mb-9">O Romana Hair Studio fica na Rua Roma, 236, na Vila Romana, em São Paulo. Fale com a nossa equipe pelo WhatsApp para consultar valores, disponibilidade e horários.</p>
+          <p className="text-[#62594f] text-lg max-w-2xl mx-auto mb-9">O Romana Hair Studio fica na Rua Roma, 236, na Lapa, Vila Romana, em São Paulo. Fale com a nossa equipe pelo WhatsApp para consultar valores, disponibilidade e horários.</p>
           <a href={whatsapp} target="_blank" rel="noreferrer" className="inline-flex rounded-2xl bg-[#465947] px-9 py-5 text-white font-extrabold uppercase tracking-wide hover:scale-105 transition">Agendar minha avaliação</a>
           <p className="text-[#62594f] text-sm mt-7">Tel. (11) 3805-3149 — (11) 2609-3149 — (11) 96199-0862 — Estacionamento no local para clientes.</p>
         </div>

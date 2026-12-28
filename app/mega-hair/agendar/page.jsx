@@ -2,7 +2,7 @@ import HeaderBooking from '../../HeaderBooking'
 
 export const metadata = {
   title: 'Agendar Avaliação de Mega Hair | Romana Hair Studio',
-  description: 'Agende sua avaliação personalizada de Mega Hair no Romana Hair Studio, na Vila Romana, pelo WhatsApp.',
+  description: 'Agende sua avaliação personalizada de Mega Hair no Romana Hair Studio, na Lapa, Vila Romana, pelo WhatsApp.',
 }
 
 const whatsapp = 'https://wa.me/5511961990862?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20de%20Mega%20Hair%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o.'
@@ -62,7 +62,7 @@ export default function AgendarMegaHairPage() {
               <span className="block italic text-[#465947]">Mega Hair?</span>
             </h1>
             <p className="text-[#62594f] text-lg leading-relaxed mb-8 max-w-xl">
-              Fale com nossa equipe pelo WhatsApp para combinar sua avaliação presencial na Vila Romana. Nela, analisamos seu cabelo e alinhamos técnica, cor, comprimento, volume e orçamento.
+              Fale com nossa equipe pelo WhatsApp para combinar sua avaliação presencial na Lapa, Vila Romana. Nela, analisamos seu cabelo e alinhamos técnica, cor, comprimento, volume e orçamento.
             </p>
 
             <div className="space-y-3 mb-9">
@@ -94,7 +94,7 @@ export default function AgendarMegaHairPage() {
             <div className="absolute inset-0 bg-gradient-to-t from-[#faf7f2]/95 via-[#faf7f2]/30 to-transparent" />
             <div className="absolute bottom-6 left-6 right-6 rounded-2xl border border-[#352e2a]/15 bg-[#faf7f2] backdrop-blur p-5">
               <p className="text-[#465947] uppercase tracking-[0.2em] text-xs font-bold mb-2">Romana Hair Studio</p>
-              <p className="text-[#62594f] font-semibold mb-1">Rua Roma, 236 — Vila Romana, São Paulo</p>
+              <p className="text-[#62594f] font-semibold mb-1">Rua Roma, 236 · Lapa, Vila Romana · São Paulo</p>
               <p className="text-[#62594f] text-sm">Estacionamento no local para clientes.</p>
             </div>
           </div>

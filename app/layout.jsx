@@ -5,11 +5,11 @@ const siteUrl = 'https://www.romanahairstudio.com.br'
 
 export const metadata = {
   metadataBase: new URL(siteUrl),
-  title: 'Salão de Beleza na Vila Romana | Romana Hair Studio',
-  description: 'Salão de beleza na Vila Romana, São Paulo. Cabelo, Mega Hair, unhas, maquiagem, estética, podologia e bronzeamento. Conheça o Romana Hair Studio.',
+  title: 'Salão de Beleza na Lapa, Vila Romana | Romana Hair Studio',
+  description: 'Salão de beleza na Lapa, Vila Romana, São Paulo. Cabelo, Mega Hair, unhas, maquiagem, estética, podologia e bronzeamento. Conheça o Romana Hair Studio.',
   openGraph: {
-    title: 'Salão de Beleza na Vila Romana | Romana Hair Studio',
-    description: 'Cabelo, Mega Hair, unhas, estética e mais na Vila Romana, São Paulo.',
+    title: 'Salão de Beleza na Lapa, Vila Romana | Romana Hair Studio',
+    description: 'Cabelo, Mega Hair, unhas, estética e mais na Lapa, Vila Romana, São Paulo.',
     siteName: 'Romana Hair Studio',
     locale: 'pt_BR',
     type: 'website',

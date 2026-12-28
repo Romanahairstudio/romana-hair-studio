@@ -2,13 +2,13 @@ import ServicoPage from '../ServicoPage'
 import Micropigmentacao from './Micropigmentacao'
 import BrowLamination from './BrowLamination'
 
-const descricao = 'Design de sobrancelha e micropigmentação na Vila Romana, Lapa. Conheça o procedimento, veja resultados reais e agende sua avaliação no Romana Hair Studio.'
+const descricao = 'Design de sobrancelha e micropigmentação na Lapa, Vila Romana. Conheça o procedimento, veja resultados reais e agende sua avaliação no Romana Hair Studio.'
 
 export const metadata = {
-  title: 'Design e Micropigmentação de Sobrancelhas na Vila Romana, Lapa | Romana Hair Studio',
+  title: 'Design e Micropigmentação de Sobrancelhas na Lapa, Vila Romana | Romana Hair Studio',
   description: descricao,
   alternates: { canonical: '/sobrancelha' },
-  openGraph: { title: 'Design e Micropigmentação de Sobrancelhas na Vila Romana | Romana Hair Studio', description: descricao },
+  openGraph: { title: 'Design e Micropigmentação de Sobrancelhas na Lapa, Vila Romana | Romana Hair Studio', description: descricao },
 }
 
 const url = 'https://www.romanahairstudio.com.br/sobrancelha'
@@ -36,10 +36,10 @@ export default function SobrancelhaPage() {
   return <ServicoPage
     schema={schema}
     whatsapp={whatsapp}
-    eyebrow="Romana Hair Studio · Vila Romana"
+    eyebrow="Romana Hair Studio · Lapa, Vila Romana"
     titulo="Design e micropigmentação de sobrancelhas"
     destaque="na Lapa, Vila Romana."
-    intro="Sobrancelhas desenhadas de acordo com o formato do seu rosto, com design e micropigmentação personalizada. Design por R$ 65, com henna ou coloração por R$ 105 e brow lamination por R$ 100, na Rua Roma, 236, Vila Romana, Lapa."
+    intro="Sobrancelhas desenhadas de acordo com o formato do seu rosto, com design e micropigmentação personalizada. Design por R$ 65, com henna ou coloração por R$ 105 e brow lamination por R$ 100, na Rua Roma, 236, Lapa, Vila Romana."
     capa={{ src: '/images/sobrancelha-resultado-03.webp', alt: 'Antes e depois de design de sobrancelha com coloração no Romana Hair Studio' }}
     servicos={[
       ['Micropigmentação de sobrancelhas', 'Implantação de pigmentos na pele para preencher falhas e valorizar o desenho, com planejamento individual.', 'R$ 850,00'],
