@@ -38,7 +38,7 @@ export default function SobrancelhaPage() {
     whatsapp={whatsapp}
     eyebrow="Romana Hair Studio · Vila Romana"
     titulo="Design e micropigmentação de sobrancelhas"
-    destaque="na Vila Romana"
+    destaque="na Lapa, Vila Romana."
     intro="Sobrancelhas desenhadas de acordo com o formato do seu rosto, com design e micropigmentação personalizada. Design por R$ 65, com henna ou coloração por R$ 105 e brow lamination por R$ 100, na Rua Roma, 236, Vila Romana, Lapa."
     capa={{ src: '/images/sobrancelha-resultado-03.webp', alt: 'Antes e depois de design de sobrancelha com coloração no Romana Hair Studio' }}
     servicos={[
